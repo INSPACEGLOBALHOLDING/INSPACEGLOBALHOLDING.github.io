@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Projects &amp; EPC Workstreams — Inspace Global Holding</title>
+  <meta name="description" content="ADIC corridor workstreams: Base B Pellet & Gas-Based HBI Plant, Energy Island (Solar, BESS & Biomass), Surin Port, Modular Data Centre, ONWA/OSWA Offshore Gas, Feedstock & HBI Supply Chain, and Base A Ore Hub Option." />
+  <link rel="canonical" href="https://inspaceglobal.com/projects/" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Spline+Sans:wght@300;400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { serif: ['Fraunces', 'serif'], body: ['"Spline Sans"', 'sans-serif'], mono: ['"Spline Sans Mono"', 'monospace'] } } } };
+  </script>
+  <link rel="stylesheet" href="/assets/site.css" />
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <nav class="max-w-6xl mx-auto px-6 h-[74px] flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/assets/igh-logo.png" alt="IGH" class="h-10 w-auto" />
+        <div class="hidden sm:block leading-tight border-l border-slate-200 pl-3">
+          <span class="font-serif text-[15px] font-medium tracking-wide text-slate-900 block">Inspace Global Holding</span>
+          <span class="text-[10px] font-mono text-slate-500 tracking-wider uppercase">Pte. Ltd. · Singapore</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium">
+        <a href="/" class="nav-link">ADIC</a>
+        <a href="/organization/" class="nav-link">Organization</a>
+        <a href="/projects/" class="nav-link active">Projects</a>
+        <a href="/investors/" class="nav-link">Investors</a>
+        <a href="/sustainability/" class="nav-link">Sustainability</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="/investors/#dataroom" class="text-[12.5px] font-medium btn-primary px-4 py-2.5 rounded-sm">Data Room</a>
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 text-slate-700 border border-slate-300 rounded-sm" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-nav" class="hidden md:hidden px-6 pb-4 pt-2 border-t border-slate-200 bg-white">
+      <div class="flex flex-col gap-3 text-sm">
+        <a href="/" class="text-slate-600 hover:text-slate-900 py-1">ADIC Overview</a>
+        <a href="/organization/" class="text-slate-600 hover:text-slate-900 py-1">Organization</a>
+        <a href="/projects/" class="brand-plum font-medium py-1">Projects</a>
+        <a href="/investors/" class="text-slate-600 hover:text-slate-900 py-1">Investors</a>
+        <a href="/sustainability/" class="text-slate-600 hover:text-slate-900 py-1">Sustainability</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="pb-14 border-b border-slate-200" style="padding-top:8.5rem;background:linear-gradient(180deg, #faf7fb 0%, #ffffff 75%);">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-4">Project Portfolio · ADIC Workstreams</div>
+      <h1 class="font-serif font-normal text-4xl sm:text-5xl text-slate-900 max-w-4xl leading-[1.1]">
+        Six corridor workstreams, structured with <span class="brand-plum italic">clear scope</span> &amp; budget discipline.
+      </h1>
+      <p class="mt-5 max-w-3xl text-slate-600 text-[16px] leading-relaxed">
+        Each asset within the Aceh Digital Industrial Campus is scoped as a standalone engineering and financing package — separating Stage 1 launch assets (~USD 1.07 Bn) from ring-fenced upstream gas development and unfunded Phase 2 options (~USD 1.19 Bn). All capital budgets are AACE Class 5 (−30% / +50%) in 2026 real US dollars unless under an executed contract.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-2.5">
+        <button type="button" class="tab-btn active" data-filter-btn="all">All Workstreams (6)</button>
+        <button type="button" class="tab-btn" data-filter-btn="stage1">Stage 1 Launch Assets</button>
+        <button type="button" class="tab-btn" data-filter-btn="infra">Power, Port &amp; Digital</button>
+        <button type="button" class="tab-btn" data-filter-btn="upstream">Gas &amp; Supply Chain</button>
+        <button type="button" class="tab-btn" data-filter-btn="option">Phase 2 Options (G4)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6 WORKSTREAM CARDS ===== -->
+  <section class="py-16 bg-[#f5f7fa] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 space-y-8">
+
+      <!-- 1. Metallurgical & Mineral Processing Hub -->
+      <article id="iron-plant" data-filter-group="stage1 option" class="panel rounded-md p-7 sm:p-9 plum-top">
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+          <div>
+            <div class="label brand-plum mb-2">Workstream 01 · Metallurgical &amp; Processing Complexes</div>
+            <h2 class="font-serif text-2xl sm:text-3xl text-slate-900">Base B Low-Carbon Iron Plant (Launch) &amp; Base A Ore Hub (Option)</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip">Stage 1: ~USD 700 M</span>
+            <span class="chip chip-muted">Option: ~USD 550 M</span>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-6">
+          <div class="panel-subtle rounded p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[12px] font-mono brand-plum font-semibold uppercase">Stage 1 Launch · Base B (AGSC)</span>
+              <span class="text-[11px] font-mono text-slate-500">FS Complete · Tender at Gate G0</span>
+            </div>
+            <p class="text-[14px] text-slate-600 leading-relaxed mb-4">
+              Gas-based ironmaking complex running on seaborne DR-grade pellet feed (no EAF included). Output is merchant Hot Briquetted Iron (HBI, 92–94% metallisation) shipped two-way through Surin Port.
+            </p>
+            <ul class="space-y-2 text-[13px] text-slate-800">
+              <li class="flex justify-between border-b border-slate-200 pb-1.5"><span>Pellet Plant (1.5 MTPA nameplate)</span><span class="num brand-plum font-medium">~USD 154 M</span></li>
+              <li class="flex justify-between border-b border-slate-200 pb-1.5"><span>Natural-Gas Shaft Furnace &amp; HBI (1.0 MTPA)</span><span class="num brand-plum font-medium">~USD 286 M</span></li>
+              <li class="flex justify-between border-b border-slate-200 pb-1.5"><span>Balance of Plant (12 km conveyor, substation, gas/water)</span><span class="num brand-plum font-medium">~USD 171 M</span></li>
+              <li class="flex justify-between border-b border-slate-200 pb-1.5"><span>Owner's Costs, FEED, Spares &amp; Contingency</span><span class="num brand-plum font-medium">~USD 89 M</span></li>
+              <li class="flex justify-between pt-1 font-semibold text-slate-900"><span>Base B Total (Chinese EPC+F target)</span><span class="num">~USD 700 M (real)</span></li>
+            </ul>
+          </div>
+
+          <div class="panel-subtle rounded p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[12px] font-mono font-semibold uppercase" style="color:var(--emerald);">Phase 2 Option · Base A (MPH)</span>
+              <span class="text-[11px] font-mono text-slate-500">Designed · Unfunded · Gate G4</span>
+            </div>
+            <p class="text-[14px] text-slate-600 leading-relaxed mb-4">
+              Regional iron-ore beneficiation hub in the Babah Rot ore corridor, modularised in <span class="text-slate-900 font-medium">1 + 1 MTPA lines</span>. Held as an option until Base B operates, local ore is independently verified, and mining benefit-share rules are issued.
+            </p>
+            <ul class="space-y-2 text-[13px] text-slate-800">
+              <li class="flex justify-between border-b border-slate-200 pb-1.5"><span>Beneficiation Plant (1 + 1 MTPA)</span><span class="num font-medium" style="color:var(--emerald);">~USD 320 M</span></li>
+              <li class="flex justify-between border-b border-slate-200 pb-1.5"><span>Reverse-Cationic Flotation Upgrade</span><span class="num font-medium" style="color:var(--emerald);">~USD 230 M</span></li>
+              <li class="flex justify-between pt-1 font-semibold text-slate-900"><span>Base A Option Envelope</span><span class="num">~USD 550 M</span></li>
+            </ul>
+            <p class="text-[12.5px] text-slate-500 mt-4">
+              Dual outlet at G4: DR-grade concentrate blends into Base B; BF-grade concentrate/pellets sell domestically. Stage 1 places zero capital on local geology.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Energy Island -->
+      <article id="energy-island" data-filter-group="stage1 infra option" class="panel rounded-md p-7 sm:p-9 emerald-top">
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+          <div>
+            <div class="label mb-2" style="color:var(--emerald);">Workstream 02 · Energy Island &amp; Campus Microgrid (IPP SPV)</div>
+            <h2 class="font-serif text-2xl sm:text-3xl text-slate-900">350 MWp Solar PV, 80 MWh BESS, 150 kV Link &amp; Biomass Co-Firing</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip chip-emerald">Phase I Executed: USD 98.0 M</span>
+            <span class="chip">Phases I–II: ~USD 150 M</span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-3 gap-5 text-[13.5px]">
+          <div class="panel-subtle rounded p-5">
+            <div class="label brand-plum mb-2">Phase I (Executed Aug 2026)</div>
+            <div class="num text-xl text-slate-900 font-semibold mb-2">100 MWp + Microgrid</div>
+            <p class="text-slate-600 leading-relaxed">
+              Located at Surin Port. Lump-sum turnkey EPC executed August 2026 at <span class="text-slate-900 font-medium">USD 98.0M</span> with China National Machinery Import &amp; Export Corporation (CMC); advance payment backed by Bank of China guarantee.
+            </p>
+          </div>
+          <div class="panel-subtle rounded p-5">
+            <div class="label brand-plum mb-2">Phase II (Stage 1 Balance)</div>
+            <div class="num text-xl text-slate-900 font-semibold mb-2">+100 MWp + 80 MWh BESS</div>
+            <p class="text-slate-600 leading-relaxed">
+              Base B solar array, battery energy storage, 10 MW dual-fuel black-start engines, and PLN 150 kV grid interconnection (import-only until own-use licence is held). Combined Phases I–II budget: <span class="text-slate-900 font-medium">~USD 150M</span>.
+            </p>
+          </div>
+          <div class="panel-subtle rounded p-5">
+            <div class="label mb-2" style="color:var(--emerald);">Phase 2 Options (Gate G4)</div>
+            <div class="num text-xl text-slate-900 font-semibold mb-2">+150 MWp + 2×50 MW CFB</div>
+            <p class="text-slate-600 leading-relaxed">
+              Solar Phase III (<span class="text-slate-900 font-medium">~USD 77M</span>) plus 2×50 MW palm-residue biomass co-firing CFB (<span class="text-slate-900 font-medium">~USD 195M</span>) with CO₂-capture interface. Total four-phase build-out: <span class="text-slate-900 font-medium">~USD 360–440M</span>.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Surin Port -->
+      <article id="surin-port" data-filter-group="stage1 infra option" class="panel rounded-md p-7 sm:p-9 gold-top">
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+          <div>
+            <div class="label brand-gold mb-2">Workstream 03 · Bulk Mineral &amp; Industrial Port (PortCo / TUKS)</div>
+            <h2 class="font-serif text-2xl sm:text-3xl text-slate-900">Surin Port — Two-Way Lagoon Terminal &amp; Deep-Water Option</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip chip-gold">Phase 1: ~USD 174 M</span>
+            <span class="chip chip-muted">Phase 2 Berth Option: ~USD 80 M</span>
+          </div>
+        </div>
+        <div class="grid lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-6 space-y-4 text-[14px] text-slate-600 leading-relaxed">
+            <p>
+              Situated in a sheltered natural lagoon listed in Indonesia's National Port Master Plan (RIPN) since 2015, supported by a <span class="text-slate-900 font-medium">50-hectare regency port-land allocation</span> and configured as a dedicated terminal (TUKS).
+            </p>
+            <ul class="space-y-2 text-[13.5px] text-slate-700">
+              <li><span class="brand-plum font-mono font-semibold">• Phase 1 (~USD 174 M):</span> Two 10,000 DWT lagoon berths built together for two-way throughput (~2.64 Mt/yr: DR-grade pellet feed inbound, HBI outbound), plus reserved berth/LNG space.</li>
+              <li><span class="brand-plum font-mono font-semibold">• Readiness:</span> Employer's priced Bill of Quantities (BOQ) and FIDIC contract package issued.</li>
+              <li><span class="brand-plum font-mono font-semibold">• Phase 2 Option (~USD 80 M):</span> Offshore jetty trestle to a deep-water berth for larger bulk carriers at Gate G4.</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="panel-subtle rounded p-3">
+              <a href="/projects/agsc/surin-port.png" data-zoom class="block rounded overflow-hidden border border-slate-200 cursor-zoom-in">
+                <img src="/projects/agsc/surin-port.png" alt="Surin Port aerial concept showing lagoon berths and offshore deep-water berth trestle" class="w-full h-auto" />
+              </a>
+              <p class="text-[11.5px] font-mono text-slate-500 mt-2.5">Surin Port full build-out concept: Phase 1 builds two lagoon berths; offshore trestle follows in Phase 2.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Modular Data Centre -->
+      <article id="mdc" data-filter-group="stage1 infra option" class="panel rounded-md p-7 sm:p-9">
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+          <div>
+            <div class="label brand-plum mb-2">Workstream 04 · AI &amp; Industrial Computing Campus (MDC)</div>
+            <h2 class="font-serif text-2xl sm:text-3xl text-slate-900">Modular Data Centre — Edge Control &amp; 8 In-Plant AI Use Cases</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip">2 MW Pilot / 15 MW Reserved</span>
+            <span class="chip chip-muted">100 MW Option: ~USD 292 M</span>
+          </div>
+        </div>
+        <p class="text-[14px] text-slate-600 leading-relaxed mb-6">
+          Prefabricated, liquid-cooled containerised modules powered by the adjacent Energy Island microgrid and accounted for separately from Stage 1 industrial CapEx. Initial in-plant AI workloads represent <span class="text-slate-900 font-medium">0.1–0.3 MW</span> of IT load (first anchor tenant of the 2 MW pilot); external compute capacity expands rack-by-rack on demand. Marketed strictly on engineering merits — power availability, design PUE, and liquid cooling.
+        </p>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-[12.5px]">
+          <div class="panel-subtle rounded p-3.5"><div class="brand-plum font-mono text-[11px] font-medium mb-1">01 · Shaft Furnace</div><div class="text-slate-900 font-semibold">Reduction Control</div><div class="text-slate-600 mt-1">Predicts metallisation &amp; carbon; reduces gas/t HBI by ~1–3%.</div></div>
+          <div class="panel-subtle rounded p-3.5"><div class="brand-plum font-mono text-[11px] font-medium mb-1">02 · Pellet Plant</div><div class="text-slate-900 font-semibold">Pellet Quality Vision</div><div class="text-slate-600 mt-1">Real-time green-ball sizing linked to firing &amp; moisture.</div></div>
+          <div class="panel-subtle rounded p-3.5"><div class="brand-plum font-mono text-[11px] font-medium mb-1">03 · Plant-Wide</div><div class="text-slate-900 font-semibold">Predictive Maintenance</div><div class="text-slate-600 mt-1">Vibration/thermal models &amp; PPE/gas-leak video vision.</div></div>
+          <div class="panel-subtle rounded p-3.5"><div class="brand-plum font-mono text-[11px] font-medium mb-1">04 · Energy Island</div><div class="text-slate-900 font-semibold">Microgrid Dispatch</div><div class="text-slate-600 mt-1">Solar/load forecasting scheduling BESS &amp; PLN grid flow.</div></div>
+          <div class="panel-subtle rounded p-3.5"><div class="brand-plum font-mono text-[11px] font-medium mb-1">05 · Surin Port</div><div class="text-slate-900 font-semibold">Port &amp; Stockyard</div><div class="text-slate-600 mt-1">Berth weather-window scheduling &amp; conveyor tear vision.</div></div>
+          <div class="panel-subtle rounded p-3.5"><div class="brand-plum font-mono text-[11px] font-medium mb-1">06 · Export Compliance</div><div class="text-slate-900 font-semibold">CBAM Carbon MRV</div><div class="text-slate-600 mt-1">Tamper-evident shipment emissions ledger protecting low-carbon premium.</div></div>
+          <div class="panel-subtle rounded p-3.5"><div class="brand-plum font-mono text-[11px] font-medium mb-1">07 · Base A Option</div><div class="text-slate-900 font-semibold">Ore Characterisation</div><div class="text-slate-600 mt-1">Interprets airborne magnetics, hyperspectral, LiDAR &amp; assays.</div></div>
+          <div class="panel-subtle rounded p-3.5"><div class="brand-plum font-mono text-[11px] font-medium mb-1">08 · Workforce</div><div class="text-slate-900 font-semibold">Operations Copilot</div><div class="text-slate-600 mt-1">On-site Bahasa Indonesia LLM &amp; operator simulator twin.</div></div>
+        </div>
+      </article>
+
+      <!-- 5. Offshore Natural Gas -->
+      <article id="natural-gas" data-filter-group="upstream" class="panel rounded-md p-7 sm:p-9">
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+          <div>
+            <div class="label brand-plum mb-2">Workstream 05 · Offshore Natural Gas Corridor (Ring-Fenced Upstream)</div>
+            <h2 class="font-serif text-2xl sm:text-3xl text-slate-900">ONWA / OSWA Shallow-Water Gas Development (Gate G0)</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip chip-muted">Title Pending BPMA (G0)</span>
+            <span class="chip">Ph 1 ~USD 160–180M · Ph 2 ~100–120M</span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 text-[13.5px] text-slate-600 leading-relaxed">
+          <div>
+            <p class="mb-3">
+              Four discovered dry-methane fields in shallow water (&lt;100 m) across ONWA and OSWA blocks. Independent CPR (May 2023) assesses three fields at <span class="text-slate-900 font-medium">1C / 2C / 3C ≈ 93 / 216 / 309 Bcf gross</span> contingent resources (vs. ~210 Bcf 20-year Base B plant demand).
+            </p>
+            <p>
+              <span class="text-slate-900 font-medium">Phased EPCI Scope:</span> Phase 1 develops northern fields (3 wells, minimal unmanned wellhead platform, export line, modular onshore receiving facility for 25–30 MMscfd; EPCI target ~USD 160–180M). Phase 2 adds the southern field (~USD 100–120M). Ring-fenced outside the Stage 1 industrial total.
+            </p>
+          </div>
+          <div class="panel-subtle rounded p-5">
+            <div class="label brand-plum mb-2">Strict Governance Posture</div>
+            <p class="text-[13px] text-slate-600 leading-relaxed">
+              In public reporting, the incumbent contractor holds 100% of both blocks. Acquisition via contract termination and direct award on equivalent terms is under negotiation with BPMA and Indonesian oil &amp; gas counsel. <span class="text-slate-900 font-medium">No construction capital is committed prior to written BPMA confirmation (Gate G0).</span>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Supply Chain -->
+      <article id="supply-chain" data-filter-group="stage1 upstream" class="panel rounded-md p-7 sm:p-9">
+        <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
+          <div>
+            <div class="label brand-plum mb-2">Workstream 06 · Feedstock &amp; HBI Supply Chain Corridor</div>
+            <h2 class="font-serif text-2xl sm:text-3xl text-slate-900">Seaborne DR-Grade Feed Inbound &amp; Dual-Market HBI Offtake</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="chip">First Feed Working Cap: ~USD 54 M</span>
+            <span class="chip">Gate G2 Conditions Precedent</span>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 text-[13.5px] text-slate-600 leading-relaxed">
+          <div class="panel-subtle rounded p-5">
+            <div class="label brand-plum mb-2">Inbound Feedstock Strategy</div>
+            <p>
+              Stage 1 runs on <span class="text-slate-900 font-medium">~1.51 Mt/yr dry seaborne DR-grade pellet feed</span> (Fe ≥ 67%, SiO₂ + Al₂O₃ ≤ ~3%) secured under a long-term supply contract — deliberately avoiding unproven domestic geology during ramp-up. Initial ~USD 54M feed inventory sits in working capital outside CapEx.
+            </p>
+          </div>
+          <div class="panel-subtle rounded p-5">
+            <div class="label brand-plum mb-2">Dual-Market HBI Offtake (HS 7203)</div>
+            <p>
+              1.0 MTPA merchant HBI (92–94% metallisation) serves (1) <span class="text-slate-900 font-medium">Indonesian EAF and induction-furnace mills</span> facing a scrap deficit and import controls, and (2) <span class="text-slate-900 font-medium">EU, Japanese &amp; Korean buyers</span> seeking lower landed carbon costs under CBAM. Binding feed and floor-price offtake contracts are mandatory Gate G2 conditions.
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== MASTER BUDGET & STATUS MATRIX ===== -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6 space-y-10">
+      <div class="panel rounded-md p-6 sm:p-8 overflow-x-auto">
+        <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-2">Master Capital Summary (Real 2026 USD · AACE Class 5)</div>
+        <h3 class="font-serif text-2xl text-slate-900 mb-5">Stage 1 Launch vs. Master Plan Options</h3>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Package</th>
+              <th>Scope</th>
+              <th>USD M (Real)</th>
+              <th>Status (December 2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="text-slate-900 font-medium">Base B Iron Plant (AGSC)</td><td>1.5 MTPA pellet + 1.0 MTPA gas DRI/HBI + BOP + owner's costs</td><td class="num brand-plum font-medium">~700</td><td>FS complete; FEED &amp; EPC+F tender open at Gate G0</td></tr>
+            <tr><td class="text-slate-900 font-medium">Energy Island (Phases I–II)</td><td>200 MWp solar + 80 MWh BESS + microgrid + 150 kV link</td><td class="num brand-plum font-medium">~150</td><td>Phase I (100 MWp, USD 98.0M) executed Aug 2026 with CMC</td></tr>
+            <tr><td class="text-slate-900 font-medium">Surin Port (Phase 1)</td><td>Two 10,000 DWT lagoon berths (~2.64 Mt/yr two-way)</td><td class="num brand-plum font-medium">~174</td><td>Priced Bill of Quantities &amp; contract package issued</td></tr>
+            <tr><td class="text-slate-900 font-medium">Development &amp; Stage B0</td><td>Gas title, upstream appraisal, Base B FEED, AMDAL &amp; port owner's costs</td><td class="num brand-plum font-medium">~46</td><td>Stage B0 in progress (Series 2026-A Notes &amp; sponsor funds)</td></tr>
+            <tr style="background:rgba(126,45,126,0.06);"><td class="text-slate-900 font-semibold">Stage 1 Launch Total</td><td class="text-slate-900">Within USD 1.10 Bn envelope (MDC 2 MW pilot &amp; upstream gas separate)</td><td class="num brand-plum font-semibold">~1,070</td><td class="brand-plum font-mono text-[12px] font-medium">Gated on G0–G2 sequence</td></tr>
+            <tr><td class="text-slate-500">Phase 2 Options (Unfunded)</td><td class="text-slate-500">Base A ore hub + flotation (550), biomass 2×50 MW (195), solar III (77), deep-water berth (80), 100 MW DC (292)</td><td class="num text-slate-500">~1,194</td><td class="text-slate-500">Released one by one post-G3 at Gate G4 (Master plan ~USD 2.26–2.30 Bn)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="panel rounded-md p-6 emerald-top">
+          <div class="label mb-3" style="color:var(--emerald);">In Place Today</div>
+          <ul class="space-y-2 text-[13px] text-slate-600 leading-relaxed">
+            <li>• Indonesian project company incorporated (PT AQIG, 30% local partner)</li>
+            <li>• Phase I solar &amp; microgrid EPC executed (USD 98.0M, Aug 2026)</li>
+            <li>• Port in National Master Plan (RIPN); 50 ha regency land allocation</li>
+            <li>• Feasibility study &amp; financial model complete; 8 plant sites screened</li>
+            <li>• Port BOQ &amp; contract package; Base A ore-hub design complete</li>
+          </ul>
+        </div>
+        <div class="panel rounded-md p-6 plum-top">
+          <div class="label brand-plum mb-3">In Progress (Development Stage)</div>
+          <ul class="space-y-2 text-[13px] text-slate-600 leading-relaxed">
+            <li>• Upstream ONWA/OSWA gas title &amp; phased field development plan</li>
+            <li>• Base B iron plant FEED &amp; Chinese EPC+F tender preparation</li>
+            <li>• Gas supply (GSA), HBI offtake &amp; seaborne feed term sheets</li>
+            <li>• Final plant site selection, AMDAL &amp; own-use power licence (IUPTLS)</li>
+            <li>• HS-code (7203) export confirmation &amp; EU CBAM verification</li>
+          </ul>
+        </div>
+        <div class="panel rounded-md p-6">
+          <div class="label mb-3">Option (Designed, Not Funded)</div>
+          <ul class="space-y-2 text-[13px] text-slate-600 leading-relaxed">
+            <li>• Base A ore beneficiation hub (1 + 1 MTPA with flotation)</li>
+            <li>• Solar Phase III (150 MWp) &amp; 2×50 MW biomass CFB units</li>
+            <li>• Offshore trestle &amp; deep-water berth at Surin Port</li>
+            <li>• Modular Data Centre expansion up to 100 MW</li>
+            <li>• Corridor expansion to 2.0 MTPA on confirmed ore/gas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="py-12 bg-[#f5f7fa] border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <img src="/assets/igh-logo.png" alt="IGH" class="h-8 w-auto" />
+          <span class="font-serif text-sm text-slate-900 font-medium">Inspace Global Holding Pte. Ltd.</span>
+          <span class="text-[11px] font-mono text-slate-500">· UEN 202427766W</span>
+        </div>
+        <div class="flex flex-wrap gap-6 text-[12.5px] text-slate-600">
+          <a href="/" class="hover:text-[#7e2d7e]">ADIC</a>
+          <a href="/organization/" class="hover:text-[#7e2d7e]">Organization</a>
+          <a href="/projects/" class="hover:text-[#7e2d7e]">Projects</a>
+          <a href="/investors/" class="hover:text-[#7e2d7e]">Investors</a>
+          <a href="/sustainability/" class="hover:text-[#7e2d7e]">Sustainability</a>
+        </div>
+      </div>
+      <div class="rule my-7"></div>
+      <p class="text-[10.5px] text-slate-500">© 2026 Inspace Global Holding Pte. Ltd. · Capital figures are AACE Class 5 (−30% / +50%) unless executed · <a href="mailto:info@inspaceglobal.com" class="brand-plum font-medium hover:underline">info@inspaceglobal.com</a></p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>

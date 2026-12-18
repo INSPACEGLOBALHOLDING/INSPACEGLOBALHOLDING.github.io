@@ -1,1 +1,11 @@
-# IGH-internet
+# Inspace Global Holding Pte. Ltd. (`inspaceglobal.com`)
+
+Pure-English institutional website for Inspace Global Holding Pte. Ltd. and the Aceh Digital Industrial Campus (ADIC).
+
+## Structure
+- `/` — ADIC welcome overview & corridor thesis
+- `/organization/` — 3-tier corporate chain, ring-fenced SPVs, FIDIC/URDG 758 governance
+- `/projects/` — 6 ADIC workstreams (aligned with `1.2.1 EPC`), light EPC scope & approximate budget scale
+- `/investors/` — Base B Rev01 economics, downside sensitivities, 3 capital entry points, Stage-Gate G0–G4 & Data Room
+- `/sustainability/` — Phased decarbonisation, EU CBAM (CN 7203) readiness, MRV & regional impact
+- `/projects/agsc/` & `/news/` — Legacy URL redirects

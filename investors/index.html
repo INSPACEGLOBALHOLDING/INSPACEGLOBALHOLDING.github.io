@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Investor Information — Inspace Global Holding</title>
+  <meta name="description" content="Investor information for ADIC and Base B: base-case economics (FS Rev01), downside sensitivities, three capital entry points, G0–G4 execution gates, and Data Room access." />
+  <link rel="canonical" href="https://inspaceglobal.com/investors/" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Spline+Sans:wght@300;400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { serif: ['Fraunces', 'serif'], body: ['"Spline Sans"', 'sans-serif'], mono: ['"Spline Sans Mono"', 'monospace'] } } } };
+  </script>
+  <link rel="stylesheet" href="/assets/site.css" />
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <nav class="max-w-6xl mx-auto px-6 h-[74px] flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/assets/igh-logo.png" alt="IGH" class="h-10 w-auto" />
+        <div class="hidden sm:block leading-tight border-l border-slate-200 pl-3">
+          <span class="font-serif text-[15px] font-medium tracking-wide text-slate-900 block">Inspace Global Holding</span>
+          <span class="text-[10px] font-mono text-slate-500 tracking-wider uppercase">Pte. Ltd. · Singapore</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium">
+        <a href="/" class="nav-link">ADIC</a>
+        <a href="/organization/" class="nav-link">Organization</a>
+        <a href="/projects/" class="nav-link">Projects</a>
+        <a href="/investors/" class="nav-link active">Investors</a>
+        <a href="/sustainability/" class="nav-link">Sustainability</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#dataroom" class="text-[12.5px] font-medium btn-primary px-4 py-2.5 rounded-sm">Data Room</a>
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 text-slate-700 border border-slate-300 rounded-sm" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div id="mobile-nav" class="hidden md:hidden px-6 pb-4 pt-2 border-t border-slate-200 bg-white">
+      <div class="flex flex-col gap-3 text-sm">
+        <a href="/" class="text-slate-600 hover:text-slate-900 py-1">ADIC Overview</a>
+        <a href="/organization/" class="text-slate-600 hover:text-slate-900 py-1">Organization</a>
+        <a href="/projects/" class="text-slate-600 hover:text-slate-900 py-1">Projects</a>
+        <a href="/investors/" class="brand-plum font-medium py-1">Investors</a>
+        <a href="/sustainability/" class="text-slate-600 hover:text-slate-900 py-1">Sustainability</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="pb-16 border-b border-slate-200" style="padding-top:8.5rem;background:linear-gradient(180deg, #faf7fb 0%, #ffffff 75%);">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-4">Investor Information · FS Rev01 (November 2026)</div>
+      <h1 class="font-serif font-normal text-4xl sm:text-5xl text-slate-900 max-w-4xl leading-[1.1]">
+        Stage-gated capital deployment with <span class="brand-plum italic">separately financeable</span> assets.
+      </h1>
+      <p class="mt-5 max-w-3xl text-slate-600 text-[16px] leading-relaxed">
+        Irreversible construction capital waits for resolved uncertainty. Before gas FID, total commitment across the corridor is capped at ~USD 130–150M (development work, the executed solar Phase I, capped pellet-plant early works, and port FEED). Growth options are designed and priced, not funded today.
+      </p>
+
+      <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 border border-slate-200 rounded-md overflow-hidden bg-white shadow-sm">
+        <div class="p-6 border-b lg:border-b-0 border-r border-slate-200">
+          <div class="label mb-2.5">Equity IRR (Base B, Nominal)</div>
+          <div class="num text-3xl brand-plum font-medium">~17.4%</div>
+          <div class="text-[12px] text-slate-500 mt-2">Project IRR ~11.9% · Payback ~6.5 yrs</div>
+        </div>
+        <div class="p-6 border-b lg:border-b-0 lg:border-r border-slate-200">
+          <div class="label mb-2.5">Steady-State EBITDA</div>
+          <div class="num text-3xl text-slate-900 font-medium">~USD 95 M<span class="text-base text-slate-500">/yr</span></div>
+          <div class="text-[12px] text-slate-500 mt-2">Real · Gross margin ~USD 95/t HBI</div>
+        </div>
+        <div class="p-6 border-r border-slate-200">
+          <div class="label mb-2.5">Debt Service Cover (DSCR)</div>
+          <div class="num text-3xl brand-plum font-medium">1.45× <span class="text-base text-slate-400">/ 1.92×</span></div>
+          <div class="text-[12px] text-slate-500 mt-2">Minimum / Average · 70% Debt / 30% Equity</div>
+        </div>
+        <div class="p-6">
+          <div class="label mb-2.5">Project NPV @ 9% WACC</div>
+          <div class="num text-3xl brand-gold font-medium">+USD 208 M</div>
+          <div class="text-[12px] text-slate-500 mt-2">Nominal WACC · Base B FS Rev01</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== THREE WAYS IN ===== -->
+  <section class="py-20 bg-[#f5f7fa] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-3xl mb-10">
+        <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-3">01 — Three Capital Entry Points</div>
+        <h2 class="font-serif font-normal text-3xl text-slate-900">Choose the Risk-Return Layer That Fits Your Mandate</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+        <div class="panel rounded-md p-7 emerald-top flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="label" style="color:var(--emerald);">Entry A · Energy Island Co.</span>
+              <span class="chip chip-emerald">Control Equity</span>
+            </div>
+            <div class="num text-2xl text-slate-900 font-semibold mb-1">≈ USD 250 M</div>
+            <div class="text-[12px] font-mono text-slate-500 mb-4">For 51% · Tranched against EPC milestones</div>
+            <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+              Board majority in the independent power company (four-phase build-out ~USD 360–440M); leads EPC and engineering of later phases with a contracted industrial anchor load next door. Phase I solar EPC (USD 98.0M) already executed.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-200 text-[12px] font-mono brand-plum">
+            Commits: Conditional on Gate G0 (gas title &amp; gov't base conditions)
+          </div>
+        </div>
+
+        <div class="panel rounded-md p-7 plum-top flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="label brand-plum">Entry B · Iron Plant Co. (Base B)</span>
+              <span class="chip">Strategic Equity</span>
+            </div>
+            <div class="num text-2xl brand-plum font-semibold mb-1">Share of ≈ USD 238 M</div>
+            <div class="text-[12px] font-mono text-slate-500 mb-4">30% Equity of ≈ USD 700 M (real) all-in cost</div>
+            <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+              Direct exposure to the earning asset (~USD 95M/yr steady-state EBITDA; ~17.4% nominal equity IRR), paired with 70% Chinese EPC+F buyer credit (60%, Sinosure-covered) and equipment finance lease (10%).
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-200 text-[12px] font-mono brand-plum">
+            Commits: Gate G2 (Gas FID), when gas, EPC+F, offtake &amp; feed sign together
+          </div>
+        </div>
+
+        <div class="panel rounded-md p-7 gold-top flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="label brand-gold">Entry C · Development Notes</span>
+              <span class="chip chip-gold">Available Now</span>
+            </div>
+            <div class="num text-2xl text-slate-900 font-semibold mb-1">USD 15 M Face</div>
+            <div class="text-[12px] font-mono text-slate-500 mb-4">12-month discount notes · 6% cash coupon</div>
+            <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+              Development-stage option on the whole corridor (Series 2026-A). Proceeds escrowed and released strictly against gas-title, FEED, tender, and permitting invoices. Holder elects repayment, conversion into sponsor equity, or a 12-month extension.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-200 text-[12px] font-mono font-medium" style="color:var(--emerald);">
+            Commits: Available immediately (Stage B0)
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BASE CASE ECONOMICS & SENSITIVITY ===== -->
+  <section class="py-20 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7 panel rounded-md p-6 sm:p-8 overflow-x-auto">
+          <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-2">02 — Iron Plant Base-Case Economics (FS Rev01)</div>
+          <h3 class="font-serif text-2xl text-slate-900 mb-5">Unit Economics &amp; Financing Structure</h3>
+          <table class="data-table">
+            <tbody>
+              <tr><td class="text-slate-500">HBI Output &amp; Metallisation</td><td class="text-slate-900 font-medium">1.0 Mt/yr · 92–94% Fe metallisation</td></tr>
+              <tr><td class="text-slate-500">HBI Reference Price</td><td class="num text-slate-900 font-medium">USD 420/t <span class="text-slate-500 font-sans text-[12px]">(incl. USD 40/t low-carbon premium)</span></td></tr>
+              <tr><td class="text-slate-500">Unit Cash Cost Breakdown</td><td class="num text-slate-900 font-medium">≈ USD 325/t <span class="text-slate-500 font-sans text-[12px]">(feed 230 · gas 48 · power 17 · O&amp;M 25 · log 5)</span></td></tr>
+              <tr><td class="text-slate-500">Gas Demand &amp; Model Price</td><td class="num text-slate-900 font-medium">28.8 MMscfd at ≈ USD 5.0/MMBtu</td></tr>
+              <tr><td class="text-slate-500">Financing Structure</td><td class="text-slate-800">60% EPC+F Buyer Credit (Sinosure, ~6.0% all-in, 3y grace + 14y annuity) · 10% Equipment Lease (~8.0%, 8y) · 30% Equity (~USD 238M nominal)</td></tr>
+              <tr><td class="text-slate-500">Returns &amp; Coverage</td><td class="num brand-plum font-semibold">Project IRR ~11.9% · Equity IRR ~17.4% · Min/Avg DSCR 1.45 / 1.92</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="lg:col-span-5 panel rounded-md p-6 sm:p-8 overflow-x-auto">
+          <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-2">03 — Stress Sensitivities</div>
+          <h3 class="font-serif text-2xl text-slate-900 mb-5">Equity IRR &amp; DSCR Resilience</h3>
+          <table class="data-table">
+            <thead>
+              <tr><th>Variable</th><th>Downside</th><th>Upside</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>HBI Price ± USD 20/t</td><td class="num">12.8% <span class="text-[11px] text-slate-400">(DSCR 1.15)</span></td><td class="num brand-plum font-medium">21.5%</td></tr>
+              <tr><td>Pellet Feed Price ± 10%</td><td class="num">12.7% <span class="text-[11px] text-slate-400">(DSCR 1.14)</span></td><td class="num brand-plum font-medium">21.6%</td></tr>
+              <tr><td>Capital Cost ± 10%</td><td class="num">15.4% <span class="text-[11px] text-slate-400">(DSCR 1.31)</span></td><td class="num brand-plum font-medium">19.6%</td></tr>
+              <tr><td>Gas USD 6.0 / USD 4.5</td><td class="num">15.1% <span class="text-[11px] text-slate-400">(DSCR 1.30)</span></td><td class="num brand-plum font-medium">18.5%</td></tr>
+            </tbody>
+          </table>
+          <p class="text-[12.5px] text-slate-500 leading-relaxed mt-5">
+            HBI price and feed price are the two dominant drivers; therefore a binding offtake agreement (with floor price or premium) and a long-term feed contract are mandatory Gate G2 Conditions Precedent.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STAGE-GATE SEQUENCE ===== -->
+  <section class="py-20 bg-[#f5f7fa] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="mb-10">
+        <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-3">04 — Stage-Gate Discipline (G0 – G4)</div>
+        <h2 class="font-serif font-normal text-3xl text-slate-900">No Gate Cleared, No Capital Released</h2>
+      </div>
+
+      <div class="panel rounded-md overflow-x-auto">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Gate</th>
+              <th>Indicative Timing</th>
+              <th>Mandatory Conditions</th>
+              <th>What Unlocks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="num brand-plum font-semibold">G0 · PSC Secured</td>
+              <td>Current Gate</td>
+              <td>BPMA written confirmation terminating incumbent PSC and awarding discovered ONWA/OSWA shallow-water fields on equivalent terms</td>
+              <td>Stage B0: upstream appraisal &amp; EPCI tender; Base B FEED &amp; EPC+F tender; site selection &amp; AMDAL (~USD 20–30M)</td>
+            </tr>
+            <tr>
+              <td class="num brand-plum font-semibold">G1 · Pellet Limited NTP</td>
+              <td>T0 − 6 to 12 mos</td>
+              <td>Plan of development (POD-I) submitted; GSA heads of terms; seaborne feed term sheet</td>
+              <td>Early works &amp; long-lead deposits capped at 7.5% of pellet-plant contract</td>
+            </tr>
+            <tr>
+              <td class="num brand-plum font-semibold">G2 · Upstream FID (= T0)</td>
+              <td>~2028 Target</td>
+              <td>20-yr GSA (~USD 5/MMBtu) &amp; ESDM allocation; binding EPC+F ≤ USD 700M; HBI offtake floor; IPP PPA; long-term feed contract</td>
+              <td>Simultaneous Full Notice to Proceed across upstream gas, pellet plant &amp; DRI/HBI</td>
+            </tr>
+            <tr>
+              <td class="num brand-plum font-semibold">G3 · Commercial Op.</td>
+              <td>T0 + 30 to 42 mos</td>
+              <td>Pellet plant running 3–6 months ahead on alternative fuel; 250–350 kt pellet stock built</td>
+              <td>DRI hot commissioning at first gas; HBI cash flows</td>
+            </tr>
+            <tr>
+              <td class="num font-semibold" style="color:var(--emerald);">G4 · Phase 2 Options</td>
+              <td>Post-G3 (~2031+)</td>
+              <td>Local ore supply secured; mining state-share rules issued; independent resource &amp; metallurgical confirmation</td>
+              <td>Base A ore hub, biomass 2×50 MW, solar Phase III, deep-water berth — each on its own trigger</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DATA ROOM CTA ===== -->
+  <section id="dataroom" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="panel rounded-lg p-8 sm:p-12 text-center plum-top" style="background:linear-gradient(180deg, #faf7fb 0%, #ffffff 100%);">
+        <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-4">05 — Qualified Counterparty Engagement</div>
+        <h2 class="font-serif font-normal text-3xl sm:text-4xl text-slate-900">Request Data Room Access</h2>
+        <p class="text-slate-600 mt-4 max-w-2xl mx-auto text-[15px] leading-relaxed">
+          Following an indication of interest and mutual NDA, qualified counterparties receive full Data Room access: Feasibility Study (<span class="num text-slate-900 font-medium">IGH-FS-ADIC-2026-001 Rev01</span>), Financial Model, Independent CPR Summary, Phase I Solar EPC Summary, Permit Register, and Disclosure Statement.
+        </p>
+
+        <div class="mt-9 grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-left max-w-4xl mx-auto">
+          <a href="mailto:info@inspaceglobal.com?subject=ADIC%20Inquiry%20-%20Energy%20Island%20Equity" class="panel panel-link rounded p-4 block">
+            <div class="label brand-plum mb-1">Entry A</div>
+            <div class="text-sm text-slate-900 font-semibold">Energy Island Equity →</div>
+          </a>
+          <a href="mailto:info@inspaceglobal.com?subject=ADIC%20Inquiry%20-%20Base%20B%20Equity%20%26%20EPC%2BF" class="panel panel-link rounded p-4 block">
+            <div class="label brand-plum mb-1">Entry B</div>
+            <div class="text-sm text-slate-900 font-semibold">Iron Plant &amp; EPC+F →</div>
+          </a>
+          <a href="mailto:info@inspaceglobal.com?subject=ADIC%20Inquiry%20-%20Series%202026-A%20Development%20Notes" class="panel panel-link rounded p-4 block">
+            <div class="label brand-gold mb-1">Entry C</div>
+            <div class="text-sm text-slate-900 font-semibold">Development Notes →</div>
+          </a>
+          <a href="mailto:info@inspaceglobal.com?subject=ADIC%20Inquiry%20-%20EPC%20%26%20Technical%20Engagement" class="panel panel-link rounded p-4 block">
+            <div class="label mb-1">Contractors</div>
+            <div class="text-sm text-slate-900 font-semibold">EPC &amp; Technical →</div>
+          </a>
+        </div>
+
+        <div class="mt-8 text-[12px] font-mono text-slate-500">
+          Direct Enquiries: <a href="mailto:info@inspaceglobal.com" class="brand-plum font-medium hover:underline">info@inspaceglobal.com</a> · Response within 5 business days
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="py-12 bg-[#f5f7fa] border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <img src="/assets/igh-logo.png" alt="IGH" class="h-8 w-auto" />
+          <span class="font-serif text-sm text-slate-900 font-medium">Inspace Global Holding Pte. Ltd.</span>
+          <span class="text-[11px] font-mono text-slate-500">· UEN 202427766W</span>
+        </div>
+        <div class="flex flex-wrap gap-6 text-[12.5px] text-slate-600">
+          <a href="/" class="hover:text-[#7e2d7e]">ADIC</a>
+          <a href="/organization/" class="hover:text-[#7e2d7e]">Organization</a>
+          <a href="/projects/" class="hover:text-[#7e2d7e]">Projects</a>
+          <a href="/investors/" class="hover:text-[#7e2d7e]">Investors</a>
+          <a href="/sustainability/" class="hover:text-[#7e2d7e]">Sustainability</a>
+        </div>
+      </div>
+      <div class="rule my-7"></div>
+      <p class="text-[10.5px] text-slate-500 leading-relaxed">
+        © 2026 Inspace Global Holding Pte. Ltd. · Not an offer, prospectus, or solicitation. All financial figures are base-case outputs from Feasibility Study Rev01 (November 2026) at AACE Class 5 accuracy, unaudited and subject to definitive agreements and Gate G0–G2 conditions precedent.
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>

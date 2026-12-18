@@ -1,701 +1,405 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<title>Inspace Global Holding — Green Steel &amp; AI Infrastructure in Aceh, Indonesia</title>
-<meta name="description" content="Inspace Global Holding (IGH) is a Singapore-incorporated industrial holding group developing the Atjeh Quantum Industrial Park green steel complex (DRI-EAF, green-hydrogen ready) with co-located AI compute in Aceh, Indonesia — structured for project finance and EPC across Southeast Asia." />
-<meta name="keywords" content="Inspace Global Holding, IGH, Atjeh Quantum Industrial Park, Aceh green steel, Indonesia green steel, DRI-EAF, green hydrogen, project finance, EPC, AI compute, KEK Special Economic Zone, decarbonization, Southeast Asia infrastructure" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Inspace Global Holding — Aceh Digital Industrial Campus (ADIC)</title>
+  <meta name="description" content="Inspace Global Holding Pte. Ltd. (Singapore) is developing the Aceh Digital Industrial Campus (ADIC) in Southwest Aceh, Indonesia — an integrated corridor combining low-carbon HBI ironmaking, a 350 MWp solar Energy Island, Surin Port logistics, modular industrial AI compute, and shallow-water gas." />
+  <link rel="canonical" href="https://inspaceglobal.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Inspace Global Holding" />
+  <meta property="og:title" content="Inspace Global Holding — Aceh Digital Industrial Campus (ADIC)" />
+  <meta property="og:description" content="An integrated low-carbon iron, clean power, dedicated bulk port, and modular industrial AI corridor on Sumatra's Indian Ocean coast." />
+  <meta property="og:url" content="https://inspaceglobal.com/" />
+  <meta property="og:image" content="https://inspaceglobal.com/projects/agsc/baseb-complex.jpg" />
 
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Spline+Sans:wght@300;400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          forest:  "#13291E",
-          forest2: "#0d1f16",
-          moss:    "#1A3A2A",
-          sage:    "#2D7D46",
-          cream:   "#F4F0E6",
-          champ:   "#C9A86A",
-          champ2:  "#E3CFA0",
-          stone:   "#9aa79d",
-        },
-        fontFamily: {
-          serif: ['Fraunces', 'serif'],
-          body:  ['"Spline Sans"', 'sans-serif'],
-          mono:  ['"Spline Sans Mono"', 'monospace'],
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Spline+Sans:wght@300;400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Fraunces', 'serif'],
+            body: ['"Spline Sans"', 'sans-serif'],
+            mono: ['"Spline Sans Mono"', 'monospace'],
+          },
         },
       },
-    },
-  };
-</script>
-
-<style>
-  :root{ --champ:#C9A86A; --sage:#2D7D46; --moss:#1A3A2A; }
-  html{scroll-behavior:smooth;}
-  body{ background:#0d1f16; color:#e7e9e4; font-family:'Spline Sans',sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
-  ::selection{background:var(--champ);color:#0d1f16;}
-  .grain{ position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.035;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
-  .aura{position:absolute;border-radius:9999px;filter:blur(90px);pointer-events:none;}
-  .rule{height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,106,.4),transparent);}
-  .rule-soft{height:1px;background:rgba(255,255,255,.08);}
-  .panel{ background:linear-gradient(165deg, rgba(255,255,255,.045), rgba(255,255,255,.012)); border:1px solid rgba(255,255,255,.08); backdrop-filter:blur(8px); transition:border-color .35s ease, transform .35s ease; }
-  .panel-gold{ border-color:rgba(201,168,106,.32); }
-  .panel:hover{ border-color:rgba(201,168,106,.28); }
-  .panel-link:hover{ transform:translateY(-2px); border-color:rgba(201,168,106,.45); }
-  .eyebrow{ letter-spacing:.32em; }
-  .kick{ letter-spacing:.22em; }
-  .num{ font-family:'Spline Sans Mono',monospace; font-variant-numeric:tabular-nums; }
-  .gold{ color:var(--champ); }
-  .serif-gold{ color:#E3CFA0; }
-  .rise{opacity:0;transform:translateY(34px);animation:rise 1s cubic-bezier(.16,1,.3,1) forwards;}
-  @keyframes rise{to{opacity:1;transform:none;}}
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1);}
-  .reveal.in{opacity:1 !important;transform:none !important;}
-  .dot{width:7px;height:7px;border-radius:50%;background:var(--champ);box-shadow:0 0 0 0 rgba(201,168,106,.55);animation:p 2.6s infinite;}
-  @keyframes p{0%{box-shadow:0 0 0 0 rgba(201,168,106,.5);}70%{box-shadow:0 0 0 11px rgba(201,168,106,0);}100%{box-shadow:0 0 0 0 rgba(201,168,106,0);}}
-  .chip{font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.06em;border:1px solid rgba(201,168,106,.3);color:var(--champ);padding:5px 12px;border-radius:2px;}
-  .nav-link{position:relative;}
-  .nav-link::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--champ);transition:width .3s ease;}
-  .nav-link:hover::after{width:100%;}
-  .nav-link:hover{color:#E3CFA0;}
-  .btn-gold{background:var(--champ);color:#13291E;transition:all .3s ease;}
-  .btn-gold:hover{background:#E3CFA0;transform:translateY(-1px);box-shadow:0 18px 40px -18px rgba(201,168,106,.7);}
-  .card-corner{position:absolute;top:20px;right:24px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--champ);border:1px solid rgba(201,168,106,.35);border-radius:50%;background:rgba(13,31,22,.4);transition:all .3s ease;}
-  .agsc-card:hover .card-corner{background:var(--champ);color:#13291E;border-color:var(--champ);transform:translate(3px,-3px);}
-  .cta-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,106,.12);border:1px solid rgba(201,168,106,.45);color:var(--champ);font-family:'Spline Sans Mono',monospace;font-size:12px;letter-spacing:.06em;padding:9px 18px;border-radius:2px;transition:all .3s ease;}
-  .agsc-card:hover .cta-pill{background:var(--champ);color:#13291E;border-color:var(--champ);}
-  .agsc-card{cursor:pointer;}
-  .lightbox{position:fixed;inset:0;background:rgba(13,31,22,.94);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;z-index:1000;opacity:0;pointer-events:none;transition:opacity .3s ease;cursor:zoom-out;}
-  .lightbox.active{opacity:1;pointer-events:auto;}
-  .lightbox img{max-width:95vw;max-height:90vh;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:scale(.92);transition:transform .35s cubic-bezier(.16,1,.3,1);border-radius:4px;}
-  .lightbox.active img{transform:scale(1);}
-  .lightbox-close{position:absolute;top:20px;right:20px;width:44px;height:44px;border-radius:50%;background:rgba(13,31,22,.7);border:1px solid rgba(201,168,106,.45);color:var(--champ);font-size:24px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;font-family:'Spline Sans',sans-serif;transition:background .25s ease;z-index:1001;}
-  .lightbox-close:hover{background:var(--champ);color:#13291E;}
-  .lightbox-hint{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.06em;color:rgba(201,168,106,.6);}
-  em.it{font-style:italic;}
-  .lang-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:30px;padding:0 10px;border:1px solid rgba(201,168,106,.4);background:transparent;color:var(--champ);font-family:'Spline Sans',sans-serif;font-size:13px;font-weight:500;border-radius:2px;cursor:pointer;transition:all .25s ease;line-height:1;}
-  .lang-toggle:hover{background:var(--champ);color:#13291E;}
-  body[data-lang="zh"] em.it{font-style:normal;}
-
-  .label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-family:'Spline Sans Mono',monospace;color:rgba(154,167,157,.85);}
-  .lang-zh{display:none;}
-  body[data-lang="zh"] .lang-en{display:none;}
-  body[data-lang="zh"] .lang-zh{display:revert;}
-  .igh-ticker{display:inline-block;animation:igh-mq 99s linear infinite;}
-  .igh-ticker:hover{animation-play-state:paused;}
-  @keyframes igh-mq{from{transform:translateX(0);}to{transform:translateX(-50%);}}
-  .tk-sep{color:rgba(201,168,106,.5);margin:0 20px;}
-  .tk-h{color:#cfd8d0;font-size:13px;}
-  .feat-arrow{transition:transform .3s ease;display:inline-block;}
-  a.feat:hover .feat-arrow{transform:translateX(4px);}
-</style>
-<link rel="canonical" href="https://inspaceglobal.com/" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Inspace Global Holding" />
-<meta property="og:title" content="Inspace Global Holding — Green Steel & AI Infrastructure in Aceh, Indonesia" />
-<meta property="og:description" content="Inspace Global Holding (IGH) is a Singapore-incorporated industrial holding group developing the Atjeh Quantum Industrial Park green steel complex (DRI-EAF, green-hydrogen ready) with co-located AI compute in Aceh, Indonesia — structured for project finance and EPC across Southeast Asia." />
-<meta property="og:url" content="https://inspaceglobal.com/" />
-<meta property="og:image" content="https://inspaceglobal.com/project-map.jpg" />
-<meta property="og:locale" content="en" />
-<meta property="og:locale:alternate" content="zh_CN" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Inspace Global Holding — Green Steel & AI Infrastructure in Aceh, Indonesia" />
-<meta name="twitter:description" content="Inspace Global Holding (IGH) is a Singapore-incorporated industrial holding group developing the Atjeh Quantum Industrial Park green steel complex (DRI-EAF, green-hydrogen ready) with co-located AI compute in Aceh, Indonesia — structured for project finance and EPC across Southeast Asia." />
-<meta name="twitter:image" content="https://inspaceglobal.com/project-map.jpg" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Inspace Global Holding Pte. Ltd.", "alternateName": ["IGH", "InSpace Global Holdings"], "url": "https://inspaceglobal.com/", "logo": "https://inspaceglobal.com/favicon.svg", "description": "Inspace Global Holding (IGH) is a Singapore-incorporated industrial holding group developing the Atjeh Quantum Industrial Park green steel complex (DRI-EAF, green-hydrogen ready) with co-located AI compute in Aceh, Indonesia — structured for project finance and EPC across Southeast Asia.", "foundingLocation": "Singapore", "areaServed": ["Indonesia", "Aceh", "Southeast Asia"], "knowsAbout": ["Green steel", "DRI-EAF steelmaking", "Green hydrogen", "Decarbonization", "Project finance", "EPC", "AI compute", "KEK Special Economic Zone", "CBAM"], "subOrganization": {"@type": "Organization", "name": "PT Atjeh Quantum Industrial Group", "description": "Indonesian operating entity for the Atjeh Quantum Industrial Park green steel complex in Aceh, Indonesia."}}</script>
+    };
+  </script>
+  <link rel="stylesheet" href="/assets/site.css" />
 </head>
-
 <body>
-<div class="grain"></div>
-
-<!-- ===== NAV ===== -->
-<header class="fixed top-0 inset-x-0 z-50" style="background:rgba(13,31,22,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06);">
-  <nav class="max-w-6xl mx-auto px-6 h-[68px] flex items-center justify-between">
-    <a href="#" class="flex items-center gap-3">
-      <div class="h-9 px-2.5 rounded-sm flex items-center justify-center" style="background:var(--moss);border:1px solid rgba(201,168,106,.4);">
-        <span class="font-serif text-champ text-base leading-none tracking-[.12em] font-medium">IGH</span>
-      </div>
-      <span class="font-serif text-[15px] tracking-wide hidden sm:inline">Inspace Global Holding<span class="text-stone font-body text-[13px]"> · Pte. Ltd.</span></span>
-    </a>
-    <div class="hidden md:flex items-center gap-9 text-[13px] text-stone">
-      <a href="#about"      class="nav-link transition" data-i18n="nav.about">About</a>
-      <a href="#operations" class="nav-link transition" data-i18n="nav.operations">Operations</a>
-      <a href="#structure"  class="nav-link transition" data-i18n="nav.structure">Group Structure</a>
-      <a href="#governance" class="nav-link transition" data-i18n="nav.governance">Governance</a>
-      <a href="/news/"      class="nav-link transition" data-i18n="nav.intel">Intelligence</a>
-      <a href="#contact"    class="nav-link transition" data-i18n="nav.contact">Contact</a>
-    </div>
-    <div class="flex items-center gap-2">
-      <button id="lang-toggle" type="button" class="lang-toggle" aria-label="Toggle language">中</button>
-      <a href="#contact" class="text-[12px] font-medium btn-gold px-4 py-2 rounded-sm" data-i18n="nav.contactBtn">Contact</a>
-    </div>
-  </nav>
-</header>
-
-<!-- ===== TICKER ===== -->
-<div class="fixed left-0 right-0 z-40" style="top:68px;background:rgba(8,18,13,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,168,106,.22);">
-  <div class="max-w-6xl mx-auto px-6 h-[40px] flex items-center gap-4 overflow-hidden">
-    <span class="flex-none flex items-center gap-2" style="color:#C9A86A;font-family:'Spline Sans Mono',monospace;font-size:10.5px;letter-spacing:.18em;"><span class="dot"></span>LIVE</span>
-    <span class="flex-none" style="color:rgba(255,255,255,.15);">|</span>
-    <div class="flex-1 overflow-hidden whitespace-nowrap">
-      <div class="igh-ticker">
-<!--TICKER_START-->
-        <span class="tk-h"><span class="lang-en">Single-window export control (Ekspor Satu Pintu) extends to ferroalloy</span><span class="lang-zh">“单一窗口出口管制机制”（Ekspor Satu Pintu）纳入铁合金</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Systems integrated on SIMBARA to curb under-invoicing and tighten export approvals</span><span class="lang-zh">各部委系统并入 SIMBARA，打击低报出口价并抬高出口审批门槛</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">What the export regime means for ABDYA iron ore: traceability forces upstream compliance</span><span class="lang-zh">出口新制对 ABDYA 铁矿的影响：溯源倒逼上游合规</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Jakarta pitches downstreaming in Baku, with iron ore and national steel as priorities</span><span class="lang-zh">印尼赴巴库推介下游化投资方案，铁矿石与国家钢铁工业列为重点</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Steel strategy extends the chain and raises the bar for furnace feed</span><span class="lang-zh">国家钢铁链条战略再延伸，高炉原料质量门槛推升</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">ABDYA ore faces tougher competition and pressure to upgrade beneficiation</span><span class="lang-zh">ABDYA 原矿面临更高标准的竞争，选矿提纯改造压力加大</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Minerba Convex 2026: 2,065 RKAB filings and only one iron smelter among 28</span><span class="lang-zh">Minerba Convex 2026：RKAB 申报 2,065 份，28 座冶炼厂中铁冶炼厂仅 1 座</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Scarce iron smelting capacity and look-through technical review of RKABs</span><span class="lang-zh">铁矿下游冶炼产能极度稀缺，RKAB 实施“实质性技术穿透”审核</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">ABDYA miners: stricter RKAB review, an offtake bottleneck, and a shift to upgraded concentrate</span><span class="lang-zh">ABDYA 矿企：RKAB 审查趋严、下游消纳瓶颈，以及向“提质深选”转型</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Indonesia pushes for pricing power in critical minerals with the BMKS exchange</span><span class="lang-zh">印尼推动关键矿产定价权，发起 BMKS 交易所</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">METEC &amp; GIFA Indonesia 2026 draws strong regional turnout</span><span class="lang-zh">2026 年印尼国际冶金展（METEC &amp; GIFA Indonesia）举行</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Nickel smelting safety and regulatory oversight under scrutiny</span><span class="lang-zh">镍冶炼安全与监管机制引发关注</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Green steel transition runs into a high energy-cost bottleneck</span><span class="lang-zh">绿色钢铁转型面临高能源成本瓶颈</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Slab and billet prices under downward pressure</span><span class="lang-zh">钢坯／钢板（Slab）价格承压下调</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Government tightens tax compliance enforcement on steel producers</span><span class="lang-zh">政府加强对钢企的税务合规与逃税打击</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Explosive growth at Batam&#x27;s Nongsa Digital Park</span><span class="lang-zh">巴淡岛农沙数字园区（Nongsa Digital Park）迎来爆炸性成长</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Power supply and load challenges come into view</span><span class="lang-zh">电力供应与负荷挑战浮现</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Multinational operators keep injecting capital</span><span class="lang-zh">跨国巨头持续注入资本</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Single-window export control (Ekspor Satu Pintu) extends to ferroalloy</span><span class="lang-zh">“单一窗口出口管制机制”（Ekspor Satu Pintu）纳入铁合金</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Systems integrated on SIMBARA to curb under-invoicing and tighten export approvals</span><span class="lang-zh">各部委系统并入 SIMBARA，打击低报出口价并抬高出口审批门槛</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">What the export regime means for ABDYA iron ore: traceability forces upstream compliance</span><span class="lang-zh">出口新制对 ABDYA 铁矿的影响：溯源倒逼上游合规</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Jakarta pitches downstreaming in Baku, with iron ore and national steel as priorities</span><span class="lang-zh">印尼赴巴库推介下游化投资方案，铁矿石与国家钢铁工业列为重点</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Steel strategy extends the chain and raises the bar for furnace feed</span><span class="lang-zh">国家钢铁链条战略再延伸，高炉原料质量门槛推升</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">ABDYA ore faces tougher competition and pressure to upgrade beneficiation</span><span class="lang-zh">ABDYA 原矿面临更高标准的竞争，选矿提纯改造压力加大</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Minerba Convex 2026: 2,065 RKAB filings and only one iron smelter among 28</span><span class="lang-zh">Minerba Convex 2026：RKAB 申报 2,065 份，28 座冶炼厂中铁冶炼厂仅 1 座</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Scarce iron smelting capacity and look-through technical review of RKABs</span><span class="lang-zh">铁矿下游冶炼产能极度稀缺，RKAB 实施“实质性技术穿透”审核</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">ABDYA miners: stricter RKAB review, an offtake bottleneck, and a shift to upgraded concentrate</span><span class="lang-zh">ABDYA 矿企：RKAB 审查趋严、下游消纳瓶颈，以及向“提质深选”转型</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Indonesia pushes for pricing power in critical minerals with the BMKS exchange</span><span class="lang-zh">印尼推动关键矿产定价权，发起 BMKS 交易所</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">METEC &amp; GIFA Indonesia 2026 draws strong regional turnout</span><span class="lang-zh">2026 年印尼国际冶金展（METEC &amp; GIFA Indonesia）举行</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Nickel smelting safety and regulatory oversight under scrutiny</span><span class="lang-zh">镍冶炼安全与监管机制引发关注</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Green steel transition runs into a high energy-cost bottleneck</span><span class="lang-zh">绿色钢铁转型面临高能源成本瓶颈</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Slab and billet prices under downward pressure</span><span class="lang-zh">钢坯／钢板（Slab）价格承压下调</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Government tightens tax compliance enforcement on steel producers</span><span class="lang-zh">政府加强对钢企的税务合规与逃税打击</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Explosive growth at Batam&#x27;s Nongsa Digital Park</span><span class="lang-zh">巴淡岛农沙数字园区（Nongsa Digital Park）迎来爆炸性成长</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Power supply and load challenges come into view</span><span class="lang-zh">电力供应与负荷挑战浮现</span></span><span class="tk-sep">◆</span><span class="tk-h"><span class="lang-en">Multinational operators keep injecting capital</span><span class="lang-zh">跨国巨头持续注入资本</span></span><span class="tk-sep">◆</span>
-<!--TICKER_END-->
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ===== HERO ===== -->
-<section class="relative min-h-screen flex items-center pt-40 pb-24 overflow-hidden" style="background:radial-gradient(130% 90% at 70% 0%, #1a3a2a 0%, #13291e 42%, #0d1f16 100%);">
-  <div class="aura" style="width:560px;height:560px;background:rgba(45,125,70,.22);top:-160px;right:-120px;"></div>
-  <div class="aura" style="width:480px;height:480px;background:rgba(201,168,106,.10);bottom:-180px;left:-140px;"></div>
-
-  <div class="relative z-10 max-w-6xl mx-auto px-6 w-full">
-    <div class="rise flex items-center gap-3 mb-9" style="animation-delay:.05s;">
-      <span class="dot"></span>
-      <span class="eyebrow text-[11px] gold font-mono uppercase" data-i18n="hero.eyebrow">Singapore · Industrial Holding Group</span>
-    </div>
-
-    <h1 class="font-serif font-light leading-[1.04] tracking-tight text-[2.5rem] sm:text-5xl lg:text-[4.5rem] max-w-5xl" data-i18n="hero.title">
-      <span class="rise block" style="animation-delay:.14s;">Industrial and energy</span>
-      <span class="rise block" style="animation-delay:.28s;">infrastructure, <em class="it serif-gold">delivered</em>.</span>
-    </h1>
-
-    <p class="rise mt-9 max-w-2xl text-lg text-stone font-light leading-relaxed" style="animation-delay:.42s;" data-i18n="hero.body">
-      Inspace Global Holding Pte. Ltd. is a <span class="serif-gold">Singapore-incorporated industrial holding group</span> developing integrated industrial, metallurgical, and clean-energy infrastructure across <span class="text-cream">Indonesia and Southeast Asia</span> &mdash; operating through regional subsidiaries on a multi-year project cycle.
-    </p>
-
-    <div class="rise mt-8 flex flex-wrap gap-2.5" style="animation-delay:.52s;">
-      <span class="chip" data-i18n="hero.chip1">Green Steel · Metallurgy</span>
-      <span class="chip" data-i18n="hero.chip2">Industrial Logistics</span>
-      <span class="chip" data-i18n="hero.chip3">Clean Energy</span>
-      <span class="chip" data-i18n="hero.chip4">EPC &middot; Project Finance</span>
-    </div>
-
-    <div class="rise mt-14 flex flex-col sm:flex-row gap-4" style="animation-delay:.62s;">
-      <a href="#operations" class="btn-gold font-medium px-7 py-3.5 rounded-sm text-[13px]" data-i18n="hero.cta1">Current Operations</a>
-      <a href="#contact" class="panel px-7 py-3.5 rounded-sm font-medium text-[13px] transition" data-i18n="hero.cta2">Contact Inspace Global</a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== INTELLIGENCE (lead) ===== -->
-<section id="intelligence" class="relative pt-16 pb-20" style="background:#0d1f16;border-bottom:1px solid rgba(255,255,255,.06);">
-  <div class="max-w-6xl mx-auto px-6">
-<!--INTEL_LATEST_START-->
-      <a href="/news/#2026-11-indonesia-iron-ore-downstream" class="feat reveal panel panel-gold rounded-md p-8 sm:p-10 block" style="border-top:2px solid var(--champ);">
-        <div class="flex items-center gap-3 mb-5">
-          <span class="dot"></span>
-          <span class="kick text-[11px] gold font-mono uppercase"><span class="lang-en">Latest intelligence · </span><span class="lang-zh">最新情报 · </span><span class="lang-en">November 2026</span><span class="lang-zh">2026 年 11 月</span></span>
+  <!-- ===== HEADER ===== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <nav class="max-w-6xl mx-auto px-6 h-[74px] flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3">
+        <img src="/assets/igh-logo.png" alt="IGH" class="h-10 w-auto" />
+        <div class="hidden sm:block leading-tight border-l border-slate-200 pl-3">
+          <span class="font-serif text-[15px] font-medium tracking-wide text-slate-900 block">Inspace Global Holding</span>
+          <span class="text-[10px] font-mono text-slate-500 tracking-wider uppercase">Pte. Ltd. · Singapore</span>
         </div>
-        <h2 class="font-serif font-light text-3xl sm:text-4xl lg:text-5xl leading-[1.12] mb-5"><span class="lang-en">Indonesia, early November 2026 — single-window ferroalloy export control, an iron-ore downstreaming pitch abroad, and only one iron smelter in operation</span><span class="lang-zh">2026 年 11 月初的印尼——铁合金单一窗口出口管制、铁矿下游化海外招商，以及全国仅 1 座在运铁冶炼厂</span></h2>
-        <p class="text-stone text-lg font-light leading-relaxed max-w-3xl mb-7"><span class="lang-en">Three developments between 27 October and 2 November 2026 reshape Indonesia&#x27;s iron-ore and metals chain: a single-window export control regime that now covers ferroalloy, an overseas pitch placing iron ore and the national steel industry at the centre of downstreaming cooperation, and official data showing just one integrated iron smelter operating nationwide. Each is read here for its knock-on effects on the iron-ore chain in Southwest Aceh (ABDYA).</span><span class="lang-zh">2026 年 10 月 27 日至 11 月 2 日的三项动态，正在重塑印尼的铁矿与金属产业链：铁合金被纳入单一窗口出口管制机制、官方在海外招商中把铁矿石与国家钢铁工业列为下游化合作重点，以及官方数据显示全国仅有 1 座一体化铁冶炼厂在运。本期逐项解读其对西南亚齐（ABDYA）铁矿产业链的传导影响。</span></p>
-        <span class="cta-pill"><span class="lang-en">Read all 9 briefings</span><span class="lang-zh">阅读全部 9 则</span> <span class="feat-arrow" aria-hidden="true">&rarr;</span></span>
       </a>
-      <div class="reveal panel rounded-md overflow-hidden mt-4">
-        <a href="/news/#2026-09-indonesia-metals-datacenters" class="flex items-center justify-between gap-5 px-6 py-4 transition group hover:bg-white/[0.02]" style="">
-          <span class="font-serif text-[16px] sm:text-[17px] leading-snug pr-4"><span class="lang-en">Indonesia in late September 2026 — from physical downstreaming to pricing power, green steel&#x27;s cost wall, and Batam&#x27;s gigawatt data-center surge</span><span class="lang-zh">2026 年 9 月下旬的印尼——从实物下游化迈向定价权、绿色钢铁的成本高墙，以及巴淡岛吉瓦级数据中心热潮</span></span>
-          <span class="shrink-0 flex items-center gap-3 num text-[12px] text-stone"><span class="lang-en">September 2026</span><span class="lang-zh">2026 年 9 月</span><span class="gold transition group-hover:translate-x-1">&rarr;</span></span>
-        </a>
-        <a href="/news/#2026-09-global-steel" class="flex items-center justify-between gap-5 px-6 py-4 transition group hover:bg-white/[0.02]" style="border-top:1px solid rgba(255,255,255,.06);">
-          <span class="font-serif text-[16px] sm:text-[17px] leading-snug pr-4"><span class="lang-en">Global steel, early September 2026 — steady U.S. output, landmark EAF greenfields, and the refining chemistry behind clean steel</span><span class="lang-zh">2026 年 9 月初全球钢铁——美国产量稳健、标志性电弧炉新建项目与洁净钢背后的精炼化学</span></span>
-          <span class="shrink-0 flex items-center gap-3 num text-[12px] text-stone"><span class="lang-en">September 2026</span><span class="lang-zh">2026 年 9 月</span><span class="gold transition group-hover:translate-x-1">&rarr;</span></span>
-        </a>
-      </div>
-<!--INTEL_LATEST_END-->
-    <div class="reveal mt-6 text-right">
-      <a href="/news/" class="cta-pill" data-i18n="intel.viewall">View all intelligence</a>
-    </div>
-  </div>
-</section>
 
-<!-- ===== ABOUT ===== -->
-<section id="about" class="relative py-28" style="background:#0d1f16;">
-  <div class="max-w-6xl mx-auto px-6">
-    <div class="reveal max-w-3xl">
-      <div class="kick text-[11px] gold font-mono uppercase mb-5" data-i18n="about.kicker">01 — About the Group</div>
-      <h2 class="font-serif font-light text-4xl sm:text-5xl leading-tight" data-i18n="about.heading">A Singapore base for <em class="it serif-gold">long-cycle</em> regional infrastructure.</h2>
-      <p class="mt-6 text-stone text-lg font-light leading-relaxed" data-i18n="about.body">Inspace Global Holding Pte. Ltd. was incorporated in the Republic of Singapore as the parent entity for industrial and energy infrastructure projects across Indonesia and Southeast Asia. The Group originates, structures, and oversees capital-intensive assets through dedicated local operating subsidiaries.</p>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-5 mt-14">
-      <div class="reveal panel rounded-md p-8">
-        <div class="kick text-[10px] gold font-mono uppercase mb-4" data-i18n="about.card1.kicker">Purpose</div>
-        <h3 class="font-serif text-xl mb-3" data-i18n="about.card1.title">Sustainable transformation</h3>
-        <p class="text-stone text-[14px] leading-relaxed" data-i18n="about.card1.body">Heavy industry underpins every developing economy yet is among the slowest to decarbonize. The Group exists to close that gap with technically rigorous, capital-disciplined integrated complexes.</p>
-      </div>
-      <div class="reveal panel rounded-md p-8" style="transition-delay:.08s;">
-        <div class="kick text-[10px] gold font-mono uppercase mb-4" data-i18n="about.card2.kicker">Approach</div>
-        <h3 class="font-serif text-xl mb-3" data-i18n="about.card2.title">Clean tech · logistics · partnership</h3>
-        <p class="text-stone text-[14px] leading-relaxed" data-i18n="about.card2.body">Integrated sites that combine production, energy generation, port logistics, and digital infrastructure on a single permitted footprint &mdash; engineered from day one for international standards.</p>
-      </div>
-      <div class="reveal panel panel-gold rounded-md p-8" style="transition-delay:.16s;">
-        <div class="kick text-[10px] gold font-mono uppercase mb-4" data-i18n="about.card3.kicker">Mandate</div>
-        <h3 class="font-serif text-xl mb-3" data-i18n="about.card3.title">Industrial &amp; energy EPC platforms</h3>
-        <p class="text-stone text-[14px] leading-relaxed" data-i18n="about.card3.body">Green steel complexes, hybrid power facilities, port-integrated logistics &mdash; structured for EPC engagement, local partnership, and international institutional comfort.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== OPERATIONS ===== -->
-<section id="operations" class="relative py-28 overflow-hidden" style="background:radial-gradient(120% 80% at 20% 30%, #15301f 0%, #0d1f16 60%);">
-  <div class="aura" style="width:420px;height:420px;background:rgba(201,168,106,.10);top:8%;right:-130px;"></div>
-  <div class="max-w-6xl mx-auto px-6 relative z-10">
-    <!-- Heading text (col-span-2) + Map (col-span-1, aligned with About's 3rd card) -->
-    <div class="grid lg:grid-cols-3 gap-10 lg:gap-5 lg:items-end">
-      <div class="reveal lg:col-span-2 flex flex-col gap-6 lg:h-full lg:justify-between">
-        <div>
-          <div class="kick text-[11px] gold font-mono uppercase mb-5" data-i18n="ops.kicker">02 — Current Operations</div>
-          <h2 class="font-serif font-light text-4xl sm:text-5xl leading-tight" data-i18n="ops.heading">An active <em class="it serif-gold">portfolio</em> across Indonesia.</h2>
-        </div>
-        <div class="space-y-5 text-stone text-lg font-light leading-relaxed max-w-2xl">
-          <p data-i18n="ops.body1">The Group is concurrently developing a flagship metallurgical complex, a hybrid energy facility, and additional projects in earlier stages of structuring.</p>
-          <p data-i18n="ops.body2">Each is a distinct asset, with its own EPC engagement timeline, capital framework, and partnership structure &mdash; advanced in parallel rather than in sequence.</p>
-          <p data-i18n="ops.body3">Together they form a phased portfolio designed for long-cycle institutional engagement, structured capital deployment, and integrated EPC delivery across Indonesia and Southeast Asia.</p>
-        </div>
+      <div class="hidden md:flex items-center gap-8 text-[13.5px] font-medium">
+        <a href="/" class="nav-link active">ADIC</a>
+        <a href="/organization/" class="nav-link">Organization</a>
+        <a href="/projects/" class="nav-link">Projects</a>
+        <a href="/investors/" class="nav-link">Investors</a>
+        <a href="/sustainability/" class="nav-link">Sustainability</a>
       </div>
 
-      <!-- ===== Project Location Map (1 column, aligned with 3rd About card) ===== -->
-      <figure class="panel rounded-md p-4 overflow-hidden lg:col-span-1">
-        <div class="mb-3">
-          <div class="kick text-[10px] gold font-mono uppercase mb-1" data-i18n="map.kicker">Project Location Map</div>
-          <p class="text-[12px] text-stone" data-i18n="map.caption">PT Atjeh Quantum Industrial Group · Aceh, Indonesia</p>
-        </div>
-        <div class="map-frame rounded-md overflow-hidden" style="background:rgba(13,31,22,.5);border:1px solid rgba(201,168,106,.18);">
-          <a href="/project-map.jpg" target="_blank" rel="noopener" style="display:block;cursor:zoom-in;" title="Click to enlarge">
-            <img src="/project-map.jpg" alt="Hand-illustrated map of IGH project locations in Aceh, Sumatra, Indonesia" style="width:100%;height:auto;display:block;"/>
-          </a>
-        </div>
-      </figure>
-    </div>
-
-    <!-- ===== FLAGSHIP : AGSC ===== -->
-    <a href="/projects/agsc/" class="agsc-card panel panel-link panel-gold rounded-md p-8 sm:p-10 block mt-14 relative" style="border-top:2px solid var(--champ);">
-      <span class="card-corner" aria-hidden="true">&#x2197;</span>
-      <div class="flex items-start justify-between mb-7 flex-wrap gap-4 pr-12">
-        <div>
-          <div class="kick text-[10px] gold font-mono uppercase" data-i18n="proj.one.kicker">Project One · Flagship</div>
-          <h3 class="font-serif text-2xl sm:text-3xl mt-2" data-i18n="proj.one.title">Aceh Integrated Green Steel Complex</h3>
-          <p class="text-[13px] text-stone mt-2" data-i18n="proj.one.location">KEK Southwest Aceh · Sumatra · Indonesia</p>
-        </div>
-        <span class="chip whitespace-nowrap" data-i18n="proj.one.status">Active · EPC Engagement</span>
-      </div>
-
-      <div class="rule-soft my-7"></div>
-
-      <div class="grid sm:grid-cols-2 gap-6 mt-2">
-        <div>
-          <div class="label mb-2" data-i18n="proj.one.configLabel">Configuration</div>
-          <p class="text-stone text-[14px] leading-relaxed" data-i18n="proj.one.configBody">Hydrogen-ready DRI-EAF green-steel line, thin-slab casting and rolling, co-located AI supercomputing center using steel waste-heat for cooling. Phase-1 bridge asset and integrated port logistics through Surin Port.</p>
-        </div>
-        <div>
-          <div class="label mb-2" data-i18n="proj.one.scaleLabel">Scale</div>
-          <p class="text-stone text-[14px] leading-relaxed" data-i18n="proj.one.scaleBody">2.5 MTPA hot-rolled coil capacity, 100 MW co-located AI compute, 40,000 DWT Handymax port access, within a 5,000-hectare KEK Special Economic Zone with 20-year corporate tax exemption.</p>
-        </div>
-      </div>
-
-      <div class="rule-soft my-7"></div>
-
-      <div class="grid grid-cols-4 gap-3 text-center">
-        <div><div class="num text-xl gold">2.5 MTPA</div><div class="text-[10px] text-stone mt-1.5" data-i18n="proj.one.stat1">Green Steel</div></div>
-        <div><div class="num text-xl gold">100 MW</div><div class="text-[10px] text-stone mt-1.5" data-i18n="proj.one.stat2">AI Compute</div></div>
-        <div><div class="num text-xl gold">5,000 ha</div><div class="text-[10px] text-stone mt-1.5" data-i18n="proj.one.stat3">KEK Zone</div></div>
-        <div><div class="num text-xl gold">20 YR</div><div class="text-[10px] text-stone mt-1.5" data-i18n="proj.one.stat4">Tax Holiday</div></div>
-      </div>
-
-      <div class="rule-soft my-7"></div>
-
-      <div class="flex items-center justify-between flex-wrap gap-4">
-        <p class="text-[12px] font-mono text-stone/75" data-i18n="proj.one.clickHint">Click anywhere on this card to open the full project profile.</p>
-        <span class="cta-pill"><span data-i18n="proj.one.cta">View Full Project Profile</span> <span aria-hidden="true">&rarr;</span></span>
-      </div>
-    </a>
-
-    <!-- ===== PIPELINE GRID : Jambi-1 + Additional Pipeline ===== -->
-    <div class="grid lg:grid-cols-2 gap-6 mt-6">
-
-      <!-- Project Two placeholder -->
-      <div class="panel placeholder-card rounded-md p-8" style="border-top:2px solid rgba(154,167,157,.3);">
-        <div class="flex items-start justify-between mb-6 flex-wrap gap-3">
-          <div>
-            <div class="kick text-[10px] font-mono uppercase" style="color:rgba(154,167,157,.85)" data-i18n="proj.two.kicker">Project Two</div>
-            <h3 class="font-serif text-xl mt-2 text-stone" data-i18n="proj.two.title">Coming Soon</h3>
-            <p class="text-[13px] text-stone/70 mt-2" data-i18n="proj.two.location">Location · forthcoming</p>
-          </div>
-          <span class="chip whitespace-nowrap" style="color:#9aa79d;border-color:rgba(154,167,157,.4)" data-i18n="proj.two.status">敬請期待</span>
-        </div>
-        <div class="rule-soft my-5"></div>
-        <p class="text-stone/80 text-[14px] leading-relaxed" data-i18n="proj.two.body">Project profile under preparation. Specifications, scale, and partnership structure will be announced in due course.</p>
-        <div class="rule-soft my-5"></div>
-        <div class="grid place-items-center py-4">
-          <div class="font-serif text-stone/40 text-2xl tracking-[.2em]">— TBA —</div>
-        </div>
-        <div class="rule-soft my-5"></div>
-        <p class="text-[11px] font-mono text-stone/60" data-i18n="proj.two.note">Stay tuned · Available upon qualified inquiry</p>
-      </div>
-
-      <!-- Project Three placeholder -->
-      <div class="panel placeholder-card rounded-md p-8" style="border-top:2px solid rgba(154,167,157,.3);">
-        <div class="flex items-start justify-between mb-6 flex-wrap gap-3">
-          <div>
-            <div class="kick text-[10px] font-mono uppercase" style="color:rgba(154,167,157,.85)" data-i18n="proj.three.kicker">Project Three</div>
-            <h3 class="font-serif text-xl mt-2 text-stone" data-i18n="proj.three.title">Coming Soon</h3>
-            <p class="text-[13px] text-stone/70 mt-2" data-i18n="proj.three.location">Location · forthcoming</p>
-          </div>
-          <span class="chip whitespace-nowrap" style="color:#9aa79d;border-color:rgba(154,167,157,.4)" data-i18n="proj.three.status">敬請期待</span>
-        </div>
-        <div class="rule-soft my-5"></div>
-        <p class="text-stone/80 text-[14px] leading-relaxed" data-i18n="proj.three.body">Project profile under preparation. Specifications, scale, and partnership structure will be announced in due course.</p>
-        <div class="rule-soft my-5"></div>
-        <div class="grid place-items-center py-4">
-          <div class="font-serif text-stone/40 text-2xl tracking-[.2em]">— TBA —</div>
-        </div>
-        <div class="rule-soft my-5"></div>
-        <p class="text-[11px] font-mono text-stone/60" data-i18n="proj.three.note">Stay tuned · Available upon qualified inquiry</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== GROUP STRUCTURE ===== -->
-<section id="structure" class="relative py-28" style="background:#0d1f16;">
-  <div class="max-w-6xl mx-auto px-6">
-    <div class="reveal max-w-3xl">
-      <div class="kick text-[11px] gold font-mono uppercase mb-5" data-i18n="struct.kicker">03 — Group Structure</div>
-      <h2 class="font-serif font-light text-4xl sm:text-5xl leading-tight" data-i18n="struct.heading">Singapore parent, <em class="it serif-gold">regional</em> operating subsidiaries.</h2>
-      <p class="mt-6 text-stone text-lg font-light leading-relaxed" data-i18n="struct.body">A two-tier corporate architecture: an offshore Singapore holding entity for international capital engagement, and onshore operating SPVs aligned with each jurisdiction's regulatory and permitting framework.</p>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-5 mt-14">
-      <div class="reveal panel panel-gold rounded-md p-8" style="border-top:2px solid var(--champ);">
-        <div class="kick text-[10px] gold font-mono uppercase mb-4" data-i18n="struct.parent.kicker">Parent</div>
-        <h3 class="font-serif text-xl mb-2" data-i18n="struct.parent.name">Inspace Global Holding Pte. Ltd.</h3>
-        <p class="text-[13px] text-stone/80 mb-5" data-i18n="struct.parent.incorp">Incorporated in the Republic of Singapore</p>
-        <p class="text-stone text-[14px] leading-relaxed" data-i18n="struct.parent.body">Group-level capital structuring, EPC partner engagement, and international counterparty interface. Holds equity participation in regional operating entities and coordinates cross-border financing.</p>
-      </div>
-      <div class="reveal panel rounded-md p-8" style="transition-delay:.08s;border-top:2px solid var(--sage);">
-        <div class="kick text-[10px] font-mono uppercase mb-4" style="color:var(--sage)" data-i18n="struct.sub.kicker">Operating Subsidiary (Indonesia)</div>
-        <h3 class="font-serif text-xl mb-2" data-i18n="struct.sub.name">PT. Atjeh Quantum Industrial Group</h3>
-        <p class="text-[13px] text-stone/80 mb-5" data-i18n="struct.sub.incorp">Indonesian Perseroan Terbatas (PT)</p>
-        <p class="text-stone text-[14px] leading-relaxed" data-i18n="struct.sub.body">On-the-ground operating entity for the Aceh integrated industrial complex. Coordinates permitting, KEK Special Economic Zone administration, local procurement, and Indonesian regulatory interface.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== GOVERNANCE ===== -->
-<section id="governance" class="relative py-28 overflow-hidden" style="background:radial-gradient(120% 80% at 80% 30%, #15301f 0%, #0d1f16 60%);">
-  <div class="aura" style="width:380px;height:380px;background:rgba(45,125,70,.16);top:8%;left:-130px;"></div>
-  <div class="max-w-6xl mx-auto px-6 relative z-10">
-    <div class="reveal max-w-3xl">
-      <div class="kick text-[11px] gold font-mono uppercase mb-5" data-i18n="gov.kicker">04 — Governance &amp; Compliance Posture</div>
-      <h2 class="font-serif font-light text-4xl sm:text-5xl leading-tight" data-i18n="gov.heading">Built for <em class="it serif-gold">institutional</em> counterparties.</h2>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-5 mt-14">
-      <div class="reveal panel rounded-md p-8">
-        <div class="label mb-4" data-i18n="gov.card1.label">Incorporation</div>
-        <h3 class="font-serif text-lg mb-3" data-i18n="gov.card1.title">Singapore Private Limited</h3>
-        <p class="text-stone text-[14px] leading-relaxed" data-i18n="gov.card1.body">Parent entity registered with the Accounting and Corporate Regulatory Authority (ACRA) of Singapore &mdash; providing a transparent and internationally recognised legal framework.</p>
-      </div>
-      <div class="reveal panel rounded-md p-8" style="transition-delay:.08s;">
-        <div class="label mb-4" data-i18n="gov.card2.label">Regulatory Engagement</div>
-        <h3 class="font-serif text-lg mb-3" data-i18n="gov.card2.title">Indonesia · KEK SEZ</h3>
-        <p class="text-stone text-[14px] leading-relaxed" data-i18n="gov.card2.body">Operating within the regulatory perimeter of Indonesia's Special Economic Zones (KEK), with active engagement with BKPM (Indonesia Investment Coordinating Board) and local authorities.</p>
-      </div>
-      <div class="reveal panel panel-gold rounded-md p-8" style="transition-delay:.16s;">
-        <div class="label mb-4" data-i18n="gov.card3.label">Sustainability Standard</div>
-        <h3 class="font-serif text-lg mb-3" data-i18n="gov.card3.title">CBAM-aligned Design</h3>
-        <p class="text-stone text-[14px] leading-relaxed" data-i18n="gov.card3.body">Project-level decarbonization trajectories engineered into design &mdash; not retrofitted &mdash; targeting European Carbon Border Adjustment Mechanism (CBAM) standards from inception.</p>
-      </div>
-    </div>
-
-    <div class="reveal panel rounded-md mt-6 p-7">
-      <p class="text-[13px] text-stone leading-relaxed" data-i18n="gov.disclosure">Detailed corporate documents &mdash; including certificate of incorporation, project-level due diligence package, and capital structure disclosures &mdash; are made available to qualified counterparties under appropriate confidentiality arrangements upon engagement.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CONTACT ===== -->
-<section id="contact" class="relative py-28" style="background:#0d1f16;">
-  <div class="max-w-6xl mx-auto px-6">
-    <div class="reveal rounded-lg p-10 sm:p-16 text-center relative overflow-hidden" style="background:radial-gradient(120% 130% at 50% 0%, #1a3a2a 0%, #13291e 70%);border:1px solid rgba(201,168,106,.28);">
-      <div class="aura" style="width:380px;height:380px;background:rgba(201,168,106,.14);top:-140px;left:50%;transform:translateX(-50%);"></div>
-      <div class="relative z-10">
-        <div class="kick text-[11px] gold font-mono uppercase mb-6" data-i18n="contact.kicker">05 — Engage With Inspace Global</div>
-        <h2 class="font-serif font-light text-3xl sm:text-5xl leading-tight max-w-3xl mx-auto" data-i18n="contact.heading">Open to <em class="it serif-gold">qualified</em> partners and counterparties.</h2>
-        <p class="text-stone mt-6 max-w-xl mx-auto font-light leading-relaxed" data-i18n="contact.body">We welcome inquiries from EPC firms, engineering and technical advisors, infrastructure investors, lenders, and institutional partners for collaboration and project development.</p>
-        <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="mailto:info@inspaceglobal.com?subject=Inspace%20Global%20Holding%20Inquiry" class="btn-gold font-medium px-9 py-4 rounded-sm">info@inspaceglobal.com</a>
-          <a href="/projects/agsc/" class="panel px-9 py-4 rounded-sm font-medium transition" data-i18n="contact.flagshipBtn">Flagship Project</a>
-        </div>
-        <div class="mt-9 grid sm:grid-cols-3 gap-4 max-w-2xl mx-auto">
-          <div>
-            <div class="label mb-2" data-i18n="contact.col1Label">Response</div>
-            <p class="text-[12px] text-stone" data-i18n="contact.col1Body">Within 5 business days</p>
-          </div>
-          <div>
-            <div class="label mb-2" data-i18n="contact.col2Label">Communication</div>
-            <p class="text-[12px] text-stone" data-i18n="contact.col2Body">Confidential &amp; professional</p>
-          </div>
-          <div>
-            <div class="label mb-2" data-i18n="contact.col3Label">Working Language</div>
-            <p class="text-[12px] text-stone" data-i18n="contact.col3Body">English / 中文</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FOOTER ===== -->
-<footer class="py-12" style="background:#0d1f16;border-top:1px solid rgba(255,255,255,.06);">
-  <div class="max-w-6xl mx-auto px-6">
-    <div class="flex flex-col md:flex-row md:items-center justify-between gap-5">
       <div class="flex items-center gap-3">
-        <div class="h-8 px-2.5 rounded-sm flex items-center justify-center" style="background:var(--moss);border:1px solid rgba(201,168,106,.4);"><span class="font-serif text-champ leading-none tracking-[.12em] text-sm font-medium">IGH</span></div>
-        <span class="font-serif text-sm" data-i18n="footer.entity">Inspace Global Holding Pte. Ltd.</span>
+        <a href="/investors/#dataroom" class="text-[12.5px] font-medium btn-primary px-4 py-2.5 rounded-sm">Data Room</a>
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 text-slate-700 border border-slate-300 rounded-sm" aria-label="Toggle navigation" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
       </div>
-      <div class="text-[11px] text-stone font-mono" data-i18n="footer.tagline">Singapore · Industrial &amp; Energy Infrastructure</div>
-    </div>
-    <div class="rule my-8"></div>
-    <div class="grid sm:grid-cols-3 gap-6 text-[12px] text-stone">
-      <div>
-        <div class="label mb-3" data-i18n="footer.col1Label">Registered Office</div>
-        <p class="leading-relaxed" data-i18n="footer.col1Body">Republic of Singapore<br/>(ACRA-registered Pte. Ltd.)</p>
-      </div>
-      <div>
-        <div class="label mb-3" data-i18n="footer.col2Label">General Inquiries</div>
-        <p class="leading-relaxed"><a href="mailto:info@inspaceglobal.com" class="hover:text-champ transition">info@inspaceglobal.com</a><br/><span data-i18n="footer.col2Body">Response within 5 business days</span></p>
-      </div>
-      <div>
-        <div class="label mb-3" data-i18n="footer.col3Label">Operating Region</div>
-        <p class="leading-relaxed" data-i18n="footer.col3Body">Indonesia · Southeast Asia<br/>(Aceh, Sumatra and beyond)</p>
+    </nav>
+    <div id="mobile-nav" class="hidden md:hidden px-6 pb-4 pt-2 border-t border-slate-200 bg-white">
+      <div class="flex flex-col gap-3 text-sm">
+        <a href="/" class="brand-plum font-medium py-1">ADIC Overview</a>
+        <a href="/organization/" class="text-slate-600 hover:text-slate-900 py-1">Organization</a>
+        <a href="/projects/" class="text-slate-600 hover:text-slate-900 py-1">Projects</a>
+        <a href="/investors/" class="text-slate-600 hover:text-slate-900 py-1">Investors</a>
+        <a href="/sustainability/" class="text-slate-600 hover:text-slate-900 py-1">Sustainability</a>
       </div>
     </div>
-    <div class="rule my-8"></div>
-    <p class="text-[10.5px] leading-relaxed text-stone/55 max-w-4xl">
-      <span data-i18n="footer.disclaimer"><span class="text-stone">Disclaimer.</span> This website is provided for general information and qualified business engagement only. All project figures &mdash; including land footprint, capacity, capital structure, timeline, and partnership references &mdash; are indicative, unaudited, and subject to ongoing engineering, due diligence, permitting, and definitive documentation. Nothing on this site constitutes an offer, solicitation, or investment recommendation. Forward-looking statements involve risks and uncertainties; actual outcomes may differ materially. Recipients should conduct independent verification and obtain professional advice.</span>
-    </p>
-    <p class="text-[10.5px] text-stone/40 font-mono mt-6">© 2026 Inspace Global Holding Pte. Ltd. · All rights reserved</p>
-  </div>
-</footer>
+  </header>
 
-<script>
-  const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.08, rootMargin:'0px 0px -10% 0px'});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  // Fallback: ensure all .reveal elements become visible+clickable after 1.2s no matter what
-  setTimeout(()=>{document.querySelectorAll('.reveal:not(.in)').forEach(el=>el.classList.add('in'));}, 1200);
-</script>
+  <!-- ===== HERO: ADIC WELCOME ===== -->
+  <section class="pt-32 pb-20 border-b border-slate-200" style="background:linear-gradient(180deg, #faf7fb 0%, #ffffff 70%);">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="flex items-center gap-2.5 mb-6">
+            <span class="dot"></span>
+            <span class="eyebrow text-[11px] brand-plum font-mono font-medium uppercase">Aceh Digital Industrial Campus · ADIC</span>
+          </div>
 
-<script>
-const I18N = {
-  zh: {
-    'lightbox.hint': '点击任意位置或按 ESC 关闭',
-    'nav.intel': '市场情报',
-    'intel.kicker': '市场情报 · 每周更新',
-    'intel.heading': '与我们相关的<em class=\"it serif-gold\">区域动态</em>，持续更新。',
-    'intel.viewall': '查看全部情报',
-    'nav.about': '集团介绍',
-    'nav.operations': '业务版图',
-    'nav.structure': '集团架构',
-    'nav.governance': '治理与合规',
-    'nav.contact': '联络方式',
-    'nav.contactBtn': '立即联络',
+          <h1 class="font-serif font-normal leading-[1.08] tracking-tight text-[2.45rem] sm:text-5xl lg:text-[3.6rem] text-slate-900">
+            A corridor, not a plant.
+            <span class="block mt-2 brand-plum italic font-light">From stranded gas to low-carbon iron.</span>
+          </h1>
 
-    'hero.eyebrow': '新加坡注册 · 工业控股集团',
-    'hero.title': '工业与能源基础设施，<em class="it serif-gold">整合落地</em>。',
-    'hero.body': 'Inspace Global Holding Pte. Ltd. 是<span class="serif-gold">注册于新加坡的工业控股集团</span>，深耕<span class="text-cream">印度尼西亚及东南亚</span>，承接综合性工业、冶金及清洁能源基础设施项目，通过属地运营子公司以多年期周期推进。',
-    'hero.chip1': '绿色钢铁与冶金',
-    'hero.chip2': '工业物流',
-    'hero.chip3': '清洁能源',
-    'hero.chip4': 'EPC · 项目融资',
-    'hero.cta1': '查看业务版图',
-    'hero.cta2': '联络 Inspace Global',
+          <p class="mt-6 max-w-2xl text-[16px] text-slate-600 leading-relaxed">
+            Developed by <span class="text-slate-900 font-medium">Inspace Global Holding Pte. Ltd.</span> in Southwest Aceh, Indonesia,
+            <span class="brand-plum font-medium">ADIC (Project Green Corridor)</span> assembles four ring-fenced industrial pillars inside a single perimeter:
+            gas-based hot-briquetted iron (<span class="text-slate-900 font-medium">Base B launch asset</span>), a dedicated <span class="text-slate-900 font-medium">Energy Island</span>,
+            a two-way <span class="text-slate-900 font-medium">Surin Port</span> bulk terminal, and an on-site <span class="text-slate-900 font-medium">Modular Data Centre</span> — with local iron-ore beneficiation (<span class="text-slate-900 font-medium">Base A</span>) held as an unfunded Phase 2 option.
+          </p>
 
-    'about.kicker': '01 — 集团介绍',
-    'about.heading': '立足新加坡，专注亚太<em class="it serif-gold">长周期</em>基础设施。',
-    'about.body': 'Inspace Global Holding Pte. Ltd. 注册于新加坡共和国，作为集团母公司统筹印度尼西亚及东南亚的工业与能源基础设施项目。集团从项目源起、架构设计到资本部署一体化推进，并由属地运营子公司具体落地执行。',
-    'about.card1.kicker': '使命',
-    'about.card1.title': '推动可持续转型',
-    'about.card1.body': '重工业是发展中经济体的支柱，却也是脱碳进程最迟缓的产业之一。集团以严谨的工程标准与资本纪律，致力于压缩这一落差。',
-    'about.card2.kicker': '方法',
-    'about.card2.title': '清洁科技 · 整合物流 · 战略合作',
-    'about.card2.body': '将生产、能源、港口物流与数字基础设施整合于同一持证园区，自规划阶段即对标国际标准设计建造。',
-    'about.card3.kicker': '业务定位',
-    'about.card3.title': '工业与能源 EPC 总承包平台',
-    'about.card3.body': '绿色钢铁综合体、混合能源设施、港口整合物流——为 EPC 合作方、属地伙伴及国际机构投资者量身搭建。',
+          <div class="mt-7 flex flex-wrap gap-2">
+            <span class="chip">1.0 MTPA Gas-Based HBI</span>
+            <span class="chip">1.5 MTPA Pellet Plant</span>
+            <span class="chip chip-emerald">Phase I Solar EPC Executed (100 MWp)</span>
+            <span class="chip chip-gold">Two-Way Bulk Port</span>
+          </div>
 
-    'ops.kicker': '02 — 业务版图',
-    'ops.heading': '横跨印度尼西亚的<em class="it serif-gold">活跃投资组合</em>。',
-    'ops.body1': '集团并行推进一处旗舰冶金综合体、一处混合能源设施，以及多个处于早期结构化阶段的项目。',
-    'ops.body2': '每一项资产均为独立标的，拥有专属的 EPC 合作时程、资本框架与合作方架构——以并行而非顺序的方式推进。',
-    'ops.body3': '三者共同构成一个分期推进的投资组合，专为长周期机构资金合作、结构化资本部署，以及横跨印度尼西亚与东南亚的整合式 EPC 交付而设计。',
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="/projects/" class="btn-primary font-medium px-7 py-3.5 rounded-sm text-[13.5px]">Explore Project Portfolio →</a>
+            <a href="/investors/" class="btn-outline font-medium px-7 py-3.5 rounded-sm text-[13.5px]">Investor Case &amp; Entry Points</a>
+          </div>
+        </div>
 
-    'map.kicker': '项目位置示意图',
-    'map.caption': 'PT Atjeh Quantum Industrial Group · 印度尼西亚 亚齐',
-    'map.region': '苏门答腊 · 面向印度洋',
+        <div class="lg:col-span-5">
+          <div class="panel rounded-md p-4 plum-top">
+            <div class="flex items-center justify-between mb-3">
+              <span class="kick text-[10.5px] brand-plum font-mono font-medium uppercase">Launch Asset · Base B Complex</span>
+              <span class="text-[11px] font-mono text-slate-500">Southwest Aceh, Indonesia</span>
+            </div>
+            <a href="/projects/agsc/baseb-complex.jpg" data-zoom class="block rounded overflow-hidden border border-slate-200 cursor-zoom-in">
+              <img src="/projects/agsc/baseb-complex.jpg" alt="ADIC Base B Coastal Low-Carbon Iron Complex and Surin Port Corridor" class="w-full h-auto object-cover" />
+            </a>
+            <p class="text-[12.5px] text-slate-600 mt-3 leading-relaxed">
+              Integrated coastal processing layout: 1.5 MTPA pellet plant, 1.0 MTPA gas-based DRI/HBI shaft furnace, and 12 km conveyor corridor linking to Surin Port.
+            </p>
+          </div>
+        </div>
+      </div>
 
-    'proj.one.kicker': '项目一 · 旗舰',
-    'proj.one.title': '亚齐绿色钢铁综合体（AGSC）',
-    'proj.one.location': '印度尼西亚 亚齐西南 KEK 经济特区 · 苏门答腊',
-    'proj.one.status': '推进中 · EPC 总承包',
-    'proj.one.configLabel': '装置配置',
-    'proj.one.configBody': '兼容氢气的 DRI-EAF 绿色钢铁产线、薄板连铸连轧、利用钢厂余热冷却的 AI 超算中心、一期过渡资产，以及经 Surin Port 的整合港口物流。',
-    'proj.one.scaleLabel': '产能规模',
-    'proj.one.scaleBody': '年产能 2.5 MTPA 热轧卷板、共址 100 MW AI 算力、40,000 DWT Handymax 等级港口，地处 5,000 公顷 KEK 经济特区，享 20 年企业所得税豁免。',
-    'proj.one.stat1': '绿色钢铁',
-    'proj.one.stat2': 'AI 算力',
-    'proj.one.stat3': 'KEK 经济特区',
-    'proj.one.stat4': '免税年限',
-    'proj.one.clickHint': '点击卡片任意位置查看完整项目档案',
-    'proj.one.cta': '查看完整项目档案',
+      <!-- KPI Strip -->
+      <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 border border-slate-200 rounded-md overflow-hidden bg-white shadow-sm">
+        <div class="p-6 border-b lg:border-b-0 border-r border-slate-200">
+          <div class="label mb-2.5">Stage 1 Capital Envelope</div>
+          <div class="num text-2xl sm:text-3xl text-slate-900 font-medium">~USD 1.07 Bn</div>
+          <div class="text-[12px] text-slate-500 mt-2">Within USD 1.10 Bn cap · Master plan ~USD 2.3 Bn</div>
+        </div>
+        <div class="p-6 border-b lg:border-b-0 lg:border-r border-slate-200">
+          <div class="label mb-2.5">Base B Iron Plant (Launch)</div>
+          <div class="num text-2xl sm:text-3xl brand-plum font-medium">~USD 700 M</div>
+          <div class="text-[12px] text-slate-500 mt-2">1.5 MTPA pellet + 1.0 MTPA HBI · Equity IRR ~17.4%</div>
+        </div>
+        <div class="p-6 border-r border-slate-200">
+          <div class="label mb-2.5">Energy Island (IPP SPV)</div>
+          <div class="num text-2xl sm:text-3xl text-slate-900 font-medium">350 MWp</div>
+          <div class="text-[12px] text-slate-500 mt-2">Phase I (100 MWp + microgrid) EPC executed · USD 98M</div>
+        </div>
+        <div class="p-6">
+          <div class="label mb-2.5">Surin Port Logistics</div>
+          <div class="num text-2xl sm:text-3xl brand-gold font-medium">~2.64 Mt/yr</div>
+          <div class="text-[12px] text-slate-500 mt-2">Phase 1 two-way lagoon terminal · Listed in RIPN</div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    'proj.two.kicker': '项目二',
-    'proj.two.title': '敬请期待',
-    'proj.two.location': '地点 · 待公布',
-    'proj.two.status': '敬请期待',
-    'proj.two.body': '项目档案准备中。装置规格、产能规模与合作架构将适时对外披露。',
-    'proj.two.note': '敬请关注 · 可于合格审查后获取详情',
+  <!-- ===== STRATEGIC THESIS: WHY THIS COAST ===== -->
+  <section class="py-20 bg-[#f5f7fa] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-3xl">
+        <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-3">01 — Why This Coast</div>
+        <h2 class="font-serif font-normal text-3xl sm:text-4xl text-slate-900 leading-tight">
+          Sequenced so each asset <span class="brand-plum italic">de-risks</span> the next.
+        </h2>
+        <p class="mt-4 text-slate-600 text-[15.5px] leading-relaxed">
+          A gas-based iron plant running on seaborne feed can be built in Oman or Malaysia. What cannot be assembled elsewhere is this exact combination on Sumatra's Indian Ocean coast — sequenced to eliminate geological and execution risk from Stage 1.
+        </p>
+      </div>
 
-    'proj.three.kicker': '项目三',
-    'proj.three.title': '敬请期待',
-    'proj.three.location': '地点 · 待公布',
-    'proj.three.status': '敬请期待',
-    'proj.three.body': '项目档案准备中。装置规格、产能规模与合作架构将适时对外披露。',
-    'proj.three.note': '敬请关注 · 可于合格审查后获取详情',
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mt-11">
+        <div class="panel rounded-md p-6 plum-top">
+          <div class="label brand-plum mb-2.5">01 · Gas Anchors It</div>
+          <h3 class="font-serif text-lg text-slate-900 mb-2">ONWA / OSWA Fields</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed">
+            Discovered shallow-water dry methane (~216 Bcf 2C across three assessed fields) covers ~20 years of reductant demand. Title is under negotiation with BPMA — zero construction capital moves before Gate G0.
+          </p>
+        </div>
 
-    'struct.kicker': '03 — 集团架构',
-    'struct.heading': '新加坡母公司，<em class="it serif-gold">属地</em>运营子公司。',
-    'struct.body': '两层公司架构：境外新加坡控股实体对接国际资本，境内属地运营子公司对接本地监管与许可框架。',
-    'struct.parent.kicker': '母公司',
-    'struct.parent.name': 'Inspace Global Holding Pte. Ltd.',
-    'struct.parent.incorp': '注册于新加坡共和国',
-    'struct.parent.body': '负责集团层级的资本架构设计、EPC 合作方对接，以及国际交易对手关系管理；持有区域运营实体股权，并统筹跨境融资。',
-    'struct.sub.kicker': '属地运营子公司（印度尼西亚）',
-    'struct.sub.name': 'PT. Atjeh Quantum Industrial Group',
-    'struct.sub.incorp': '印度尼西亚 PT（有限责任公司）',
-    'struct.sub.body': '亚齐综合工业园区的属地运营主体，负责许可证申请、KEK 经济特区行政事务、本地采购，以及印度尼西亚政府监管对接。',
+        <div class="panel rounded-md p-6 plum-top">
+          <div class="label brand-plum mb-2.5">02 · Power Pays Its Way</div>
+          <h3 class="font-serif text-lg text-slate-900 mb-2">Energy Island IPP</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed">
+            Independent power company supplying contracted industrial loads next door under long-term PPAs. Phase I (100 MWp solar + microgrid, USD 98.0M) is already under an executed turnkey EPC contract.
+          </p>
+        </div>
 
-    'gov.kicker': '04 — 治理与合规',
-    'gov.heading': '为<em class="it serif-gold">机构级</em>交易对手量身打造。',
-    'gov.card1.label': '注册架构',
-    'gov.card1.title': '新加坡私人有限公司',
-    'gov.card1.body': '母公司于新加坡会计与企业管制局（ACRA）注册，提供透明、国际认可的法律框架。',
-    'gov.card2.label': '监管对接',
-    'gov.card2.title': '印度尼西亚 · KEK 经济特区',
-    'gov.card2.body': '在印度尼西亚经济特区（KEK）监管框架内运营，与 BKPM（印尼投资协调委员会）及地方政府保持常态化沟通。',
-    'gov.card3.label': '可持续标准',
-    'gov.card3.title': 'CBAM 合规设计',
-    'gov.card3.body': '项目级的脱碳路径自设计阶段即纳入，非事后改造——自始即对标欧洲碳边境调整机制（CBAM）。',
-    'gov.disclosure': '详尽公司文件——包括公司注册证书、项目级尽职调查包及资本架构信息披露——将在合格交易对手介入后，依保密约定提供。',
+        <div class="panel rounded-md p-6 gold-top">
+          <div class="label brand-gold mb-2.5">03 · Port Ties It Together</div>
+          <h3 class="font-serif text-lg text-slate-900 mb-2">Surin Port Gateway</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed">
+            Sheltered natural lagoon listed in the National Port Master Plan (RIPN) with 50 ha port-land allocation. Configured two-way for seaborne DR-grade feed inbound and HBI outbound.
+          </p>
+        </div>
 
-    'contact.kicker': '05 — 业务联络',
-    'contact.heading': '欢迎<em class="it serif-gold">合格</em>合作方与机构交易对手。',
-    'contact.body': '诚邀 EPC 承包方、工程与技术顾问、基础设施投资者、贷款机构以及机构合作方，就合作与项目开发与我们联络。',
-    'contact.flagshipBtn': '旗舰项目',
-    'contact.col1Label': '回复时效',
-    'contact.col1Body': '5 个工作日内',
-    'contact.col2Label': '沟通原则',
-    'contact.col2Body': '保密 · 专业',
-    'contact.col3Label': '工作语言',
-    'contact.col3Body': 'English / 中文',
+        <div class="panel rounded-md p-6 emerald-top">
+          <div class="label mb-2.5" style="color:var(--emerald);">04 · Ore Is The Upside</div>
+          <h3 class="font-serif text-lg text-slate-900 mb-2">Base A Option (Gate G4)</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed">
+            Stage 1 operates on seaborne DR-grade feed (Fe ≥ 67%). Once Base B, port, and power operate and local ore is independently verified, Base A unlocks regional blending and processing upside.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    'footer.entity': 'Inspace Global Holding Pte. Ltd.',
-    'footer.tagline': '新加坡 · 工业与能源基础设施',
-    'footer.col1Label': '注册地',
-    'footer.col1Body': '新加坡共和国<br/>（ACRA 注册私人有限公司）',
-    'footer.col2Label': '业务联络',
-    'footer.col2Body': '5 个工作日内回复',
-    'footer.col3Label': '运营版图',
-    'footer.col3Body': '印度尼西亚 · 东南亚<br/>（亚齐、苏门答腊及邻近区域）',
-    'footer.disclaimer': '<span class="text-stone">免责声明。</span>本网站仅用于一般信息披露及合格商业洽询。所有项目数据——包括用地面积、产能、资本架构、推进时程及合作方信息——均为指示性、未经审计，以持续之工程、尽职调查、许可证申请及最终文件为准。本网站任何内容不构成要约、招揽或投资建议。前瞻性陈述涉及风险与不确定性，实际结果可能存在重大差异。接收者应自行独立核实并寻求专业意见。'
-  }
-};
+  <!-- ===== PORTFOLIO SNAPSHOT ===== -->
+  <section class="py-20 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-11">
+        <div class="max-w-2xl">
+          <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-3">02 — Corridor Architecture</div>
+          <h2 class="font-serif font-normal text-3xl sm:text-4xl text-slate-900 leading-tight">
+            Six integrated workstreams, <span class="brand-plum italic">ring-fenced</span> by SPV.
+          </h2>
+        </div>
+        <a href="/projects/" class="btn-outline px-5 py-2.5 rounded-sm text-[12.5px] font-mono self-start md:self-auto">
+          View All Workstreams &amp; Budgets →
+        </a>
+      </div>
 
-(function(){
-  const STORAGE_KEY = 'igh-lang';
-  function applyLang(lang){
-    document.body.setAttribute('data-lang', lang);
-    document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-Hans' : 'en');
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if(!el.dataset.origHtml){ el.dataset.origHtml = el.innerHTML; }
-      if(lang === 'zh' && I18N.zh[key]){
-        el.innerHTML = I18N.zh[key];
-      } else {
-        el.innerHTML = el.dataset.origHtml;
-      }
-    });
-    const btn = document.getElementById('lang-toggle');
-    if(btn){ btn.textContent = (lang === 'zh') ? 'EN' : '中'; btn.setAttribute('aria-label', lang === 'zh' ? 'Switch to English' : '切換為中文'); }
-    localStorage.setItem(STORAGE_KEY, lang);
-  }
-  function init(){
-    const stored = localStorage.getItem(STORAGE_KEY) || 'en';
-    applyLang(stored);
-    const btn = document.getElementById('lang-toggle');
-    if(btn){
-      btn.addEventListener('click', () => {
-        const current = localStorage.getItem(STORAGE_KEY) || 'en';
-        applyLang(current === 'zh' ? 'en' : 'zh');
-      });
-    }
-  }
-  if(document.readyState === 'loading'){ document.addEventListener('DOMContentLoaded', init); } else { init(); }
-})();
-</script>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <a href="/projects/#iron-plant" class="panel panel-link rounded-md p-6 block plum-top">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="label brand-plum">Metallurgical · Base B</span>
+            <span class="chip">Launch Asset</span>
+          </div>
+          <h3 class="font-serif text-xl text-slate-900 mb-2">Low-Carbon Iron Plant (AGSC)</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+            1.5 MTPA pellet plant + 1.0 MTPA natural-gas DRI/HBI (92–94% metallisation) + 12 km conveyor &amp; balance of plant.
+          </p>
+          <div class="pt-3 border-t border-slate-200 flex justify-between text-[12px] font-mono">
+            <span class="text-slate-500">Stage 1 Budget</span>
+            <span class="brand-plum font-medium">~USD 700 M</span>
+          </div>
+        </a>
 
-<!-- Lightbox overlay -->
-<div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
-  <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
-  <img id="lightbox-img" src="" alt=""/>
-  <div class="lightbox-hint" data-i18n="lightbox.hint">Click anywhere or press ESC to close</div>
-</div>
+        <a href="/projects/#energy-island" class="panel panel-link rounded-md p-6 block emerald-top">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="label" style="color:var(--emerald);">Power · IPP SPV</span>
+            <span class="chip chip-emerald">Phase I Signed</span>
+          </div>
+          <h3 class="font-serif text-xl text-slate-900 mb-2">Energy Island &amp; Microgrid</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+            350 MWp solar across three phases, 80 MWh BESS, 150 kV grid link &amp; Phase 2 2×50 MW biomass co-firing.
+          </p>
+          <div class="pt-3 border-t border-slate-200 flex justify-between text-[12px] font-mono">
+            <span class="text-slate-500">Phases I–II / Master</span>
+            <span class="brand-plum font-medium">~USD 150 M / 422 M</span>
+          </div>
+        </a>
 
-<script>
-(function(){
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightbox-img');
-  function openLightbox(src, alt){
-    lightboxImg.src = src;
-    lightboxImg.alt = alt || '';
-    lightbox.classList.add('active');
-    lightbox.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeLightbox(){
-    lightbox.classList.remove('active');
-    lightbox.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-    setTimeout(()=>{ lightboxImg.src=''; }, 350);
-  }
-  // Intercept clicks on image anchors
-  document.querySelectorAll('a[href$="project-map.jpg"], a[href$="project-map.png"]').forEach(a => {
-    a.addEventListener('click', function(e){
-      e.preventDefault();
-      const img = a.querySelector('img');
-      openLightbox(a.href, img?.alt);
-    });
-  });
-  lightbox.addEventListener('click', closeLightbox);
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape' && lightbox.classList.contains('active')) closeLightbox();
-  });
-})();
-</script>
+        <a href="/projects/#surin-port" class="panel panel-link rounded-md p-6 block gold-top">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="label brand-gold">Logistics · PortCo</span>
+            <span class="chip chip-gold">BOQ Ready</span>
+          </div>
+          <h3 class="font-serif text-xl text-slate-900 mb-2">Surin Port Bulk Terminal</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+            Two 10,000 DWT lagoon berths configured two-way (~2.64 Mt/yr) on 50 ha regency land; deep-water berth in Phase 2.
+          </p>
+          <div class="pt-3 border-t border-slate-200 flex justify-between text-[12px] font-mono">
+            <span class="text-slate-500">Phase 1 Budget</span>
+            <span class="brand-plum font-medium">~USD 174 M</span>
+          </div>
+        </a>
+
+        <a href="/projects/#mdc" class="panel panel-link rounded-md p-6 block">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="label brand-plum">Digital · Operational Brain</span>
+            <span class="chip">2 MW Pilot</span>
+          </div>
+          <h3 class="font-serif text-xl text-slate-900 mb-2">Modular Data Centre (MDC)</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+            Liquid-cooled containerised compute on a 15 MW site hosting 8 in-plant industrial AI &amp; CBAM MRV workloads.
+          </p>
+          <div class="pt-3 border-t border-slate-200 flex justify-between text-[12px] font-mono">
+            <span class="text-slate-500">Accounting</span>
+            <span class="brand-plum font-medium">Separate SPV</span>
+          </div>
+        </a>
+
+        <a href="/projects/#natural-gas" class="panel panel-link rounded-md p-6 block">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="label brand-plum">Upstream · Ring-Fenced</span>
+            <span class="chip chip-muted">Gate G0 Pending</span>
+          </div>
+          <h3 class="font-serif text-xl text-slate-900 mb-2">ONWA / OSWA Shallow-Water Gas</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+            Four discovered fields (~216 Bcf 2C across 3 assessed fields) developed in two offshore phases under EPCI.
+          </p>
+          <div class="pt-3 border-t border-slate-200 flex justify-between text-[12px] font-mono">
+            <span class="text-slate-500">Ph 1 / Ph 2 Target</span>
+            <span class="brand-plum font-medium">~USD 160–180M / 100–120M</span>
+          </div>
+        </a>
+
+        <a href="/projects/#supply-chain" class="panel panel-link rounded-md p-6 block">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="label brand-plum">Commercial Corridor</span>
+            <span class="chip">G2 Condition</span>
+          </div>
+          <h3 class="font-serif text-xl text-slate-900 mb-2">Feedstock &amp; HBI Offtake</h3>
+          <p class="text-[13.5px] text-slate-600 leading-relaxed mb-4">
+            Seaborne DR-grade pellet feed inbound (~1.51 Mt/yr dry); 1.0 MTPA HBI to Indonesian EAFs &amp; CBAM export buyers.
+          </p>
+          <div class="pt-3 border-t border-slate-200 flex justify-between text-[12px] font-mono">
+            <span class="text-slate-500">Option · Base A Ore Hub</span>
+            <span class="font-medium" style="color:var(--emerald);">~USD 550 M (G4)</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORGANIZATION & LOCATION PREVIEW ===== -->
+  <section class="py-20 bg-[#f5f7fa]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7">
+          <div class="kick text-[11px] brand-plum font-mono font-medium uppercase mb-3">03 — Governance &amp; Regional Footprint</div>
+          <h2 class="font-serif font-normal text-3xl sm:text-4xl text-slate-900 leading-tight">
+            Singapore parent discipline. <span class="brand-plum italic">Indonesian</span> asset execution.
+          </h2>
+          <p class="mt-4 text-slate-600 text-[15.5px] leading-relaxed">
+            Inspace Global Holding Pte. Ltd. (Singapore, UEN <span class="num text-slate-900 font-medium">202427766W</span>) serves as project sponsor, FDI platform, and offshore EPC contracting entity. In Indonesia, permitting and land access are anchored through <span class="text-slate-900 font-medium">PT Atjeh Quantum Industrial Group</span> (70% held via intermediate PMA <span class="text-slate-900 font-medium">PT IGH Green Industrial</span>, 30% held by our Acehnese local partner), while each operating pillar sits in a ring-fenced SPV.
+          </p>
+          <div class="grid sm:grid-cols-3 gap-4 mt-7">
+            <div class="panel rounded p-4">
+              <div class="label mb-1">Contract Basis</div>
+              <div class="text-sm text-slate-900 font-semibold">FIDIC Silver Book</div>
+              <div class="text-[12px] text-slate-500 mt-1">Fixed lump-sum EPC+F turnkey</div>
+            </div>
+            <div class="panel rounded p-4">
+              <div class="label mb-1">Guarantee Rule</div>
+              <div class="text-sm text-slate-900 font-semibold">URDG 758</div>
+              <div class="text-[12px] text-slate-500 mt-1">On-demand bank guarantees prior to advance</div>
+            </div>
+            <div class="panel rounded p-4">
+              <div class="label mb-1">Gate Discipline</div>
+              <div class="text-sm text-slate-900 font-semibold">Gate G0 First</div>
+              <div class="text-[12px] text-slate-500 mt-1">No major CapEx before written gas title</div>
+            </div>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="/organization/" class="btn-outline px-6 py-3 rounded-sm text-[13px] font-medium">Corporate Structure &amp; Governance →</a>
+            <a href="/investors/" class="btn-primary px-6 py-3 rounded-sm text-[13px] font-medium">Investor Information &amp; Returns →</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="panel rounded-md p-4">
+            <div class="flex items-center justify-between mb-3">
+              <span class="label brand-plum">Corridor Map · Aceh, Sumatra</span>
+              <span class="text-[11px] font-mono text-slate-500">Indian Ocean Coast</span>
+            </div>
+            <a href="/project-map.jpg" data-zoom class="block rounded overflow-hidden border border-slate-200 cursor-zoom-in">
+              <img src="/project-map.jpg" alt="Location map of ADIC and PT Atjeh Quantum Industrial Group in Southwest Aceh, Sumatra" class="w-full h-auto" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="py-12 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <img src="/assets/igh-logo.png" alt="IGH" class="h-8 w-auto" />
+          <span class="font-serif text-sm text-slate-900 font-medium">Inspace Global Holding Pte. Ltd.</span>
+          <span class="text-[11px] font-mono text-slate-500">· UEN 202427766W</span>
+        </div>
+        <div class="flex flex-wrap gap-6 text-[12.5px] text-slate-600">
+          <a href="/" class="hover:text-[#7e2d7e]">ADIC</a>
+          <a href="/organization/" class="hover:text-[#7e2d7e]">Organization</a>
+          <a href="/projects/" class="hover:text-[#7e2d7e]">Projects</a>
+          <a href="/investors/" class="hover:text-[#7e2d7e]">Investors</a>
+          <a href="/sustainability/" class="hover:text-[#7e2d7e]">Sustainability</a>
+        </div>
+      </div>
+
+      <div class="rule my-7"></div>
+
+      <div class="grid sm:grid-cols-3 gap-6 text-[12px] text-slate-600">
+        <div>
+          <div class="label mb-2">Registered Office</div>
+          <p class="leading-relaxed">60 Paya Lebar Road #12-03, Paya Lebar Square<br />Singapore 409051</p>
+        </div>
+        <div>
+          <div class="label mb-2">Institutional Inquiries</div>
+          <p class="leading-relaxed"><a href="mailto:info@inspaceglobal.com" class="brand-plum font-medium hover:underline">info@inspaceglobal.com</a><br />Response within 5 business days</p>
+        </div>
+        <div>
+          <div class="label mb-2">Operating Footprint</div>
+          <p class="leading-relaxed">Southwest Aceh, Sumatra, Indonesia<br />Aceh Digital Industrial Campus (ADIC)</p>
+        </div>
+      </div>
+
+      <div class="rule my-7"></div>
+
+      <p class="text-[11px] leading-relaxed text-slate-500 max-w-5xl">
+        <span class="text-slate-700 font-medium">Disclaimer.</span> This website is provided for preliminary informational purposes only and does not constitute an offer, solicitation, prospectus, or investment recommendation in any jurisdiction. Capital costs are AACE Class 5 estimates (−30% / +50%); financial figures reflect base-case feasibility study outputs (November 2026) and are forward-looking, unaudited, and subject to definitive documentation, due diligence, permitting, and Gate G0–G2 conditions precedent. Gas figures represent SPE-PRMS contingent resources (2023) and are not reserves; neither IGH nor PT AQIG holds mining licences, and provincial iron-ore statistics do not represent sponsor-held NI 43-101 or JORC resources.
+      </p>
+      <p class="text-[10.5px] text-slate-400 font-mono mt-4">© 2026 Inspace Global Holding Pte. Ltd. · All rights reserved</p>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
 </body>
 </html>
