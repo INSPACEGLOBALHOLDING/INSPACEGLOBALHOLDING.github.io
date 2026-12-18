@@ -4,9 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <title>Projects &amp; EPC Workstreams — Inspace Global Holding</title>
-  <meta name="description" content="ADIC workstreams: Base B Low-Carbon Iron Plant, Base A Ore Hub Option, Energy Island & Micro Grid, Bulk Mineral Logistic Hub (Surin Port, 3 phases), Modular Data Centre, ONWA/OSWA Offshore Gas, and Supply Chain." />
+  <title>Projects &amp; EPC Workstreams | Low-Carbon HBI, Micro Grid &amp; Surin Port — IGH</title>
+  <meta name="description" content="ADIC EPC packages in Aceh, Indonesia: Base B 1.5 MTPA pellet &amp; 1.0 MTPA gas-based DRI/HBI plant, Base A ore beneficiation option, 350 MWp solar BESS industrial microgrid, 3-phase Surin Port bulk mineral terminal, 15 MW modular AI data centre, and ONWA/OSWA shallow-water gas." />
   <link rel="canonical" href="https://inspaceglobal.com/projects/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Inspace Global Holding" />
+  <meta property="og:title" content="ADIC Project Portfolio &amp; Interactive Engineering — Inspace Global Holding" />
+  <meta property="og:description" content="Seven ring-fenced industrial packages: Base B gas DRI/HBI, Base A beneficiation option, solar BESS microgrid, 3-phase Surin Port bulk terminal, modular AI compute, and 3D offshore ONWA gas simulation." />
+  <meta property="og:url" content="https://inspaceglobal.com/projects/" />
+  <meta property="og:image" content="https://inspaceglobal.com/assets/surin-lagoon-aerial.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ADIC Projects &amp; EPC Packages — Inspace Global Holding" />
+  <meta name="twitter:description" content="Explore Base B, Base A, Energy Island Micro Grid, 3-phase Surin Port, Modular Data Centre, and 3D ONWA shallow-water gas walkthroughs." />
+  <meta name="twitter:image" content="https://inspaceglobal.com/assets/surin-lagoon-aerial.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "ADIC Project Portfolio & EPC Workstreams",
+    "url": "https://inspaceglobal.com/projects/",
+    "isPartOf": { "@id": "https://inspaceglobal.com/#website" },
+    "about": { "@id": "https://inspaceglobal.com/#organization" }
+  }
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -196,12 +216,25 @@
             </p>
           </div>
         </div>
-        <div class="panel-subtle rounded p-3">
-          <div class="flex flex-wrap items-center justify-between gap-2 px-1 pb-2.5">
-            <span class="text-[11.5px] font-mono font-medium uppercase" style="color:var(--emerald);">Interactive 2D Micro Grid Simulation · 24h Dispatch &amp; Black-Start Islanding (45 Scenes)</span>
-            <a href="/animations/energy-island.html" target="_blank" rel="noopener" class="text-[11.5px] font-mono text-slate-700 hover:text-[#7e2d7e] underline">Open Fullscreen ↗</a>
+        <div class="grid lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-5 panel-subtle rounded p-3">
+            <div class="flex items-center justify-between px-1 pb-2.5">
+              <span class="text-[11.5px] font-mono font-medium uppercase" style="color:var(--emerald);">Micro Grid 3D Simulation Video</span>
+              <span class="text-[11px] font-mono text-slate-500">Solar · BESS · Islanding</span>
+            </div>
+            <video controls playsinline preload="metadata" class="w-full rounded border border-slate-200 bg-slate-900 aspect-video">
+              <source src="/assets/microgrid-simulation.mp4" type="video/mp4" />
+              Your browser does not support embedded video playback.
+            </video>
+            <p class="text-[11.5px] font-mono text-slate-500 mt-2.5">3D engineering walkthrough of the 150 kV Energy Island microgrid: zero-export PLN interconnection, 24h solar/BESS dispatch, modular compute flex load, and seamless &le; 150 ms islanding transfer.</p>
           </div>
-          <iframe src="/animations/energy-island.html" title="Interactive 2D Energy Island and Micro Grid Walkthrough" loading="lazy" class="w-full h-[560px] rounded border border-slate-200 bg-white"></iframe>
+          <div class="lg:col-span-7 panel-subtle rounded p-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 px-1 pb-2.5">
+              <span class="text-[11.5px] font-mono font-medium uppercase" style="color:var(--emerald);">Interactive 2D Micro Grid Simulation · 45 Scenes</span>
+              <a href="/animations/energy-island.html" target="_blank" rel="noopener" class="text-[11.5px] font-mono text-slate-700 hover:text-[#7e2d7e] underline">Open Fullscreen ↗</a>
+            </div>
+            <iframe src="/animations/energy-island.html" title="Interactive 2D Energy Island and Micro Grid Walkthrough" loading="lazy" class="w-full h-[540px] rounded border border-slate-200 bg-white"></iframe>
+          </div>
         </div>
       </article>
 
@@ -292,8 +325,8 @@
           </div>
           <div class="lg:col-span-6">
             <div class="panel-subtle rounded p-3">
-              <a href="/assets/mdc-masterplan.png" data-zoom class="block rounded overflow-hidden border border-slate-200 cursor-zoom-in">
-                <img src="/assets/mdc-masterplan.png" alt="ADIC 15 MW Modular Data Center (Phase 1 2 MW Active), 100 MW Solar Farm, 100-Room Hotel, and 80m-100m buffer zone site masterplan" class="w-full h-auto" />
+              <a href="/assets/mdc-masterplan.jpg" data-zoom class="block rounded overflow-hidden border border-slate-200 cursor-zoom-in">
+                <img src="/assets/mdc-masterplan.jpg" alt="ADIC 15 MW Modular Data Center (Phase 1 2 MW Active), 100 MW Solar Farm, 100-Room Hotel, and 80m-100m buffer zone site masterplan" class="w-full h-auto" />
               </a>
               <p class="text-[11.5px] font-mono text-slate-500 mt-2">Campus masterplan: 15 MW MDC (2 MW Phase 1 active) paired directly with 100 MW solar farm, 100-room support hotel, and an 80–100 m buffer zone.</p>
             </div>
@@ -323,29 +356,29 @@
             <span class="chip">Ph 1 ~USD 160–180M · Ph 2 ~100–120M</span>
           </div>
         </div>
-        <div class="grid lg:grid-cols-12 gap-6 items-start">
-          <div class="lg:col-span-6 space-y-4 text-[13.5px] text-slate-600 leading-relaxed">
-            <p>
-              Four discovered dry-methane fields in shallow water (&lt;100 m) across ONWA and OSWA blocks. Independent CPR (May 2023) assesses three fields at <span class="text-slate-900 font-medium">1C / 2C / 3C ≈ 93 / 216 / 309 Bcf gross</span> contingent resources (vs. ~210 Bcf 20-year Base B plant demand).
-            </p>
-            <p>
-              <span class="text-slate-900 font-medium">Phased EPCI Scope:</span> Phase 1 develops northern fields (3 wells, minimal unmanned wellhead platform, subsea export line, modular onshore receiving facility for 25–30 MMscfd; EPCI target ~USD 160–180M). Phase 2 adds the southern field (~USD 100–120M). Ring-fenced outside the Stage 1 industrial total.
-            </p>
-            <div class="panel-subtle rounded p-4">
+        <div class="space-y-6">
+          <div class="grid lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-7 space-y-4 text-[13.5px] text-slate-600 leading-relaxed">
+              <p>
+                Four discovered dry-methane fields in shallow water (&lt;100 m) across ONWA and OSWA blocks. Independent CPR (May 2023) assesses three fields at <span class="text-slate-900 font-medium">1C / 2C / 3C ≈ 93 / 216 / 309 Bcf gross</span> contingent resources (vs. ~210 Bcf 20-year Base B plant demand).
+              </p>
+              <p>
+                <span class="text-slate-900 font-medium">Phased EPCI Scope:</span> Phase 1 develops northern fields (3 wells, minimal unmanned wellhead platform, subsea export line, modular onshore receiving facility for 25–30 MMscfd; EPCI target ~USD 160–180M). Phase 2 adds the southern field (~USD 100–120M). Ring-fenced outside the Stage 1 industrial total.
+              </p>
+            </div>
+            <div class="lg:col-span-5 panel-subtle rounded p-4">
               <div class="label brand-plum mb-1.5">Strict Governance Posture</div>
               <p class="text-[12.5px] text-slate-600 leading-relaxed">
                 In public reporting, the incumbent contractor holds 100% of both blocks. Acquisition via contract termination and direct award on equivalent terms is under negotiation with BPMA and Indonesian oil &amp; gas counsel. <span class="text-slate-900 font-medium">No construction capital is committed prior to written BPMA confirmation (Gate G0).</span>
               </p>
             </div>
           </div>
-          <div class="lg:col-span-6">
-            <div class="panel-subtle rounded p-3">
-              <video controls playsinline preload="metadata" class="w-full rounded border border-slate-200 bg-slate-900 aspect-video">
-                <source src="/assets/onwa-baseb-pipeline.mp4" type="video/mp4" />
-                Your browser does not support embedded video playback.
-              </video>
-              <p class="text-[11.5px] font-mono text-slate-500 mt-2.5">Conceptual gas corridor: ONWA offshore shallow-water platform → subsea pipeline → Teluk Surin ORF → ~12 km inland corridor → Base B (~28.8 MMscfd).</p>
+          <div class="panel-subtle rounded p-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 px-1 pb-2.5">
+              <span class="text-[11.5px] font-mono brand-plum font-medium uppercase">Interactive 3D Real-Scene Simulation · ONWA / OSWA Shallow-Water Gas Corridor (2026–2049)</span>
+              <a href="/animations/onwa-3d.html" target="_blank" rel="noopener" class="text-[11.5px] font-mono text-slate-700 hover:text-[#7e2d7e] underline">Open Fullscreen 3D Simulation ↗</a>
             </div>
+            <iframe src="/animations/onwa-3d.html" title="Interactive 3D ONWA Shallow-Water Gas Corridor Simulation" loading="lazy" class="w-full h-[580px] rounded border border-slate-200 bg-slate-950"></iframe>
           </div>
         </div>
       </article>
