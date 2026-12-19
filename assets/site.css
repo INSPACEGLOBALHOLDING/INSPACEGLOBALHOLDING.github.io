@@ -385,74 +385,65 @@ body {
   cursor: pointer;
 }
 
-/* ===== FIVE DISTINCT PAGE THEMES ===== */
+/* ===== FIVE DISTINCT PAGE THEMES (MUTED INSTITUTIONAL PAPER) ===== */
 body.theme-adic {
-  --page-bg: #f6f0f8;
-  --page-bg-alt: #ede3f1;
-  --page-hero-top: #e7d6ee;
-  --page-header: rgba(246, 240, 248, 0.94);
-  --page-footer: #e7dced;
-  --page-border: #d9c6e0;
-  --page-accent: #7e2d7e;
+  --page-bg: #f7f4f8;
+  --page-bg-alt: #f0ebf2;
+  --page-hero-top: #ebe2ef;
+  --page-footer: #ece6ef;
+  --page-border: #ddd5e1;
 }
 
 body.theme-org {
-  --page-bg: #eef4fb;
-  --page-bg-alt: #e1ebf6;
-  --page-hero-top: #d6e4f5;
-  --page-header: rgba(238, 244, 251, 0.94);
-  --page-footer: #d9e5f3;
-  --page-border: #c1d3e8;
-  --page-accent: #1d4ed8;
+  --page-bg: #f2f5f9;
+  --page-bg-alt: #e9eef4;
+  --page-hero-top: #e2eaf3;
+  --page-footer: #e6ecf3;
+  --page-border: #d2dce7;
 }
 
 body.theme-projects {
-  --page-bg: #edf5f7;
-  --page-bg-alt: #e0eef2;
-  --page-hero-top: #d4e8ee;
-  --page-header: rgba(237, 245, 247, 0.94);
-  --page-footer: #d8e9ee;
-  --page-border: #bad4dc;
-  --page-accent: #0e7490;
+  --page-bg: #f1f6f7;
+  --page-bg-alt: #e7eff1;
+  --page-hero-top: #dfeaed;
+  --page-footer: #e4ecef;
+  --page-border: #cedbe0;
 }
 
 body.theme-investors {
-  --page-bg: #f8f3e9;
-  --page-bg-alt: #f0e8d7;
-  --page-hero-top: #ebe0c8;
-  --page-header: rgba(248, 243, 233, 0.94);
-  --page-footer: #ebe1cd;
-  --page-border: #dccba9;
-  --page-accent: #a67824;
+  --page-bg: #f8f5ef;
+  --page-bg-alt: #f1ece2;
+  --page-hero-top: #ece5d7;
+  --page-footer: #efe9dd;
+  --page-border: #e0d8c7;
 }
 
 body.theme-sustainability {
-  --page-bg: #ecf6f2;
-  --page-bg-alt: #deefe8;
-  --page-hero-top: #d0e8df;
-  --page-header: rgba(236, 246, 242, 0.94);
-  --page-footer: #d5e9e1;
-  --page-border: #b6d8cc;
-  --page-accent: #0f766e;
+  --page-bg: #f1f6f4;
+  --page-bg-alt: #e7efec;
+  --page-hero-top: #deeae5;
+  --page-footer: #e3ece9;
+  --page-border: #cddbd6;
 }
 
 body[class*="theme-"] {
   background-color: var(--page-bg);
 }
 
+/* Unified IGH Plum header across all five pages for institutional cohesion */
 body[class*="theme-"] > header {
-  background-color: var(--page-header);
-  border-bottom: 2px solid var(--page-accent);
-  box-shadow: 0 2px 12px -6px rgba(15, 23, 42, 0.14);
+  background-color: rgba(255, 255, 255, 0.94);
+  border-bottom: 1.5px solid rgba(126, 45, 126, 0.55);
+  box-shadow: 0 2px 10px -8px rgba(15, 23, 42, 0.16);
 }
 
 body[class*="theme-"] > header .nav-link.active {
-  color: var(--page-accent);
+  color: var(--plum);
 }
 
 body[class*="theme-"] > header .nav-link.active::after,
 body[class*="theme-"] > header .nav-link:hover::after {
-  background: var(--page-accent);
+  background: var(--plum);
 }
 
 body[class*="theme-"] > section:first-of-type {
@@ -480,7 +471,7 @@ body[class*="theme-"] .panel {
 }
 
 body[class*="theme-"] .panel:hover {
-  border-color: var(--page-accent);
+  border-color: rgba(126, 45, 126, 0.42);
 }
 
 body[class*="theme-"] .data-table th {
