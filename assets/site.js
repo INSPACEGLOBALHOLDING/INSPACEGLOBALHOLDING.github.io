@@ -1,4 +1,13 @@
 (function () {
+  // 0. Privacy-safe B2B event tracking helper (non-blocking if gtag is unavailable)
+  function track(name, params) {
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, params || {});
+      }
+    } catch (_) {}
+  }
+
   // 1. Scroll reveal with fallback
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
@@ -75,6 +84,7 @@
         lb.classList.add('active');
         lb.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
+        track('diagram_zoom', { asset: a.getAttribute('href') || '' });
       });
     });
     lb.addEventListener('click', closeLb);
@@ -82,4 +92,29 @@
       if (e.key === 'Escape' && lb.classList.contains('active')) closeLb();
     });
   }
+
+  // 5. Bind B2B conversion events
+  document.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
+    a.addEventListener('click', () => {
+      track('contact_email_click', { link_url: a.getAttribute('href') || '', page: location.pathname });
+    });
+  });
+
+  document.querySelectorAll('a[href*="dataroom"]').forEach((a) => {
+    a.addEventListener('click', () => {
+      track('data_room_click', { source_page: location.pathname });
+    });
+  });
+
+  document.querySelectorAll('a[href^="/animations/"]').forEach((a) => {
+    a.addEventListener('click', () => {
+      track('fullscreen_walkthrough_click', { target: a.getAttribute('href') || '' });
+    });
+  });
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      track('workstream_filter', { filter: btn.getAttribute('data-filter-btn') || '' });
+    });
+  });
 })();
