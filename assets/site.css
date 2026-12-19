@@ -384,3 +384,105 @@ body {
   justify-content: center;
   cursor: pointer;
 }
+
+/* ===== FIVE DISTINCT PAGE THEMES ===== */
+body.theme-adic {
+  --page-bg: #f6f0f8;
+  --page-bg-alt: #ede3f1;
+  --page-hero-top: #e7d6ee;
+  --page-header: rgba(246, 240, 248, 0.94);
+  --page-footer: #e7dced;
+  --page-border: #d9c6e0;
+  --page-accent: #7e2d7e;
+}
+
+body.theme-org {
+  --page-bg: #eef4fb;
+  --page-bg-alt: #e1ebf6;
+  --page-hero-top: #d6e4f5;
+  --page-header: rgba(238, 244, 251, 0.94);
+  --page-footer: #d9e5f3;
+  --page-border: #c1d3e8;
+  --page-accent: #1d4ed8;
+}
+
+body.theme-projects {
+  --page-bg: #edf5f7;
+  --page-bg-alt: #e0eef2;
+  --page-hero-top: #d4e8ee;
+  --page-header: rgba(237, 245, 247, 0.94);
+  --page-footer: #d8e9ee;
+  --page-border: #bad4dc;
+  --page-accent: #0e7490;
+}
+
+body.theme-investors {
+  --page-bg: #f8f3e9;
+  --page-bg-alt: #f0e8d7;
+  --page-hero-top: #ebe0c8;
+  --page-header: rgba(248, 243, 233, 0.94);
+  --page-footer: #ebe1cd;
+  --page-border: #dccba9;
+  --page-accent: #a67824;
+}
+
+body.theme-sustainability {
+  --page-bg: #ecf6f2;
+  --page-bg-alt: #deefe8;
+  --page-hero-top: #d0e8df;
+  --page-header: rgba(236, 246, 242, 0.94);
+  --page-footer: #d5e9e1;
+  --page-border: #b6d8cc;
+  --page-accent: #0f766e;
+}
+
+body[class*="theme-"] {
+  background-color: var(--page-bg);
+}
+
+body[class*="theme-"] > header {
+  background-color: var(--page-header);
+  border-bottom: 2px solid var(--page-accent);
+  box-shadow: 0 2px 12px -6px rgba(15, 23, 42, 0.14);
+}
+
+body[class*="theme-"] > header .nav-link.active {
+  color: var(--page-accent);
+}
+
+body[class*="theme-"] > header .nav-link.active::after,
+body[class*="theme-"] > header .nav-link:hover::after {
+  background: var(--page-accent);
+}
+
+body[class*="theme-"] > section:first-of-type {
+  background: linear-gradient(180deg, var(--page-hero-top) 0%, var(--page-bg) 82%);
+  border-bottom-color: var(--page-border);
+}
+
+body[class*="theme-"] > section:nth-of-type(even) {
+  background-color: var(--page-bg-alt);
+  border-bottom-color: var(--page-border);
+}
+
+body[class*="theme-"] > section:nth-of-type(odd):not(:first-of-type) {
+  background-color: var(--page-bg);
+  border-bottom-color: var(--page-border);
+}
+
+body[class*="theme-"] > footer {
+  background-color: var(--page-footer);
+  border-top: 1px solid var(--page-border);
+}
+
+body[class*="theme-"] .panel {
+  border-color: var(--page-border);
+}
+
+body[class*="theme-"] .panel:hover {
+  border-color: var(--page-accent);
+}
+
+body[class*="theme-"] .data-table th {
+  background: var(--page-bg);
+}
